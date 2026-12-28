@@ -12,7 +12,7 @@
     <!-- ═══════════════════════════════════════════════
          SEO: Meta description — EN + ES keywords
     ═══════════════════════════════════════════════ -->
-    <meta name="description" content="Dancing on Architecture — screendance / videodanza at the intersection of dance and architecture. Official Selection: POOL Berlin, FIVRS 2026, OFF Curiosa Granada, TJLAND FVO 2026. Marc Zaragoza, Roser Tutusaus, Tom Weksler. Barcelona.">
+    <meta name="description" content="Dancing on Architecture — screendance / videodanza at the intersection of dance and architecture. Wintering, selected for the 4th Matsu Biennial 2027. Marc Zaragoza, Roser Tutusaus, Tom Weksler. Barcelona.">
 
     <!-- ═══════════════════════════════════════════════
          SEO: Keywords (secondary signal, still useful)
@@ -40,7 +40,6 @@
     <meta property="og:locale:alternate" content="ca_ES">
     <meta property="og:locale:alternate" content="fr_FR">
     <meta property="og:locale:alternate" content="de_DE">
-    <meta property="og:locale:alternate" content="zh_CN">
     <meta property="og:locale:alternate" content="ja_JP">
 
     <!-- ═══════════════════════════════════════════════
@@ -59,7 +58,7 @@
     <link rel="alternate" hreflang="ca" href="https://dancing-on-architecture.org/">
     <link rel="alternate" hreflang="fr" href="https://dancing-on-architecture.org/">
     <link rel="alternate" hreflang="de" href="https://dancing-on-architecture.org/">
-    <link rel="alternate" hreflang="zh" href="https://dancing-on-architecture.org/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://dancing-on-architecture.org/">
     <link rel="alternate" hreflang="ja" href="https://dancing-on-architecture.org/">
     <link rel="alternate" hreflang="x-default" href="https://dancing-on-architecture.org/">
 
@@ -150,10 +149,22 @@
         {
           "@type": "Event",
           "@id": "https://dancing-on-architecture.org/#tjland2026",
-          "name": "TJLAND FVO 2026 — TJ Land Queer Fest",
-          "description": "Official Selection of '1: Structure' (Dancing on Architecture) at TJLAND FVO 2026, TJ Land Queer Fest.",
+          "name": "TJLAND FIVQ 2026",
+          "description": "Official Selection of '1: Structure' (Dancing on Architecture) at TJLAND FIVQ 2026.",
           "organizer": {"@type": "Organization", "name": "Cuarto Fractal", "url": "https://cuartofractal.com/tj-land-queer-fest/"},
           "workFeatured": {"@id": "https://dancing-on-architecture.org/#project"}
+        },
+        {
+          "@type": "ExhibitionEvent",
+          "@id": "https://dancing-on-architecture.org/#matsu2027",
+          "name": "4th Matsu Biennial — Wintering",
+          "description": "'Wintering' (Dancing on Architecture), selected for the 4th Matsu Biennial.",
+          "url": "https://matsubiennial.tw/en/news/details/102",
+          "startDate": "2027-08-20",
+          "endDate": "2027-11-07",
+          "location": {"@type": "Place", "name": "Dongju, Matsu Islands"},
+          "organizer": {"@type": "Organization", "name": "Matsu Biennial", "url": "https://matsubiennial.tw/en/"},
+          "workFeatured": {"@type": "CreativeWork", "name": "Wintering", "url": "https://dancing-on-architecture.org/wintering.html"}
         },
         {
           "@type": "Award",
@@ -166,7 +177,7 @@
     </script>
 
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 
     <!-- ═══════════════════════════════════════════════
@@ -176,6 +187,26 @@
          the popup hides from Google's main index pass.
     ═══════════════════════════════════════════════ -->
     <style>
+        /* Popup: Wintering + 1: Structure */
+        .popup-wintering { display: block; }
+        .popup-wintering img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; filter: grayscale(100%); transition: filter .8s ease; }
+        .popup-wintering:hover img { filter: none; }
+        #pool-popup .popup-laurels { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; align-items: center; }
+        #pool-popup .popup-laurels img { width: 100%; height: 90px; max-height: none; object-fit: contain; filter: brightness(0) invert(1); }
+        #pool-popup .popup-structure { margin-bottom: 0; }
+        #pool-popup .popup-structure video, #pool-popup .popup-structure:hover video { aspect-ratio: 21 / 9; height: auto; object-fit: cover; filter: grayscale(100%) brightness(.5); }
+        #pool-popup .popup-text-content { justify-content: flex-start; margin-bottom: 40px; }
+        #pool-popup .popup-text-content p { margin-bottom: 16px; }
+        #pool-popup .popup-text-content .popup-big { font-size: clamp(34px, 3.4vw, 50px); line-height: 1; letter-spacing: -.03em; text-transform: none; font-weight: 900; }
+        .popup-big span { font-weight: 400; font-size: .75em; white-space: nowrap; }
+        .popup-sel { font-weight: 700; }
+        @media (max-width: 900px) {
+            #pool-popup .popup-laurels { grid-template-columns: repeat(3, 1fr); gap: 14px 12px; }
+            #pool-popup .popup-laurels img { height: 64px; }
+            #pool-popup .popup-structure video, #pool-popup .popup-structure:hover video { aspect-ratio: auto; height: 190px; }
+        }
+        #pool-popup .doc-links a { font-size: 11px; padding-top: 8px; }
+
         .seo-only {
             position: absolute;
             width: 1px;
@@ -197,11 +228,13 @@
     ═══════════════════════════════════════════════ -->
     <div class="seo-only" aria-hidden="true">
         <h2>Dance and Architecture — Danza y Arquitectura — International Festival Selections 2026</h2>
-        <p>Dancing on Architecture — danza y arquitectura — screendance / videodanza project by Marc Zaragoza, Roser Tutusaus and Tom Weksler, selected for four international festivals in 2026:</p>
+        <p>Dancing on Architecture — danza y arquitectura — screendance / videodanza project by Marc Zaragoza, Roser Tutusaus and Tom Weksler, selected for six international festivals in 2026 and for the 4th Matsu Biennial 2027:</p>
+        <p>Selected: "Wintering" 越冬, videodance and site-specific project for the 4th Matsu Biennial, Dongju, Matsu Islands, 20 August – 7 November 2027.</p>
+        <p>Official Selection 2026: Mignolo International Screendance Festival and 17th Athens Video Dance Project.</p>
         <p>Official Selection: POOL Movement Art Film Festival Berlin 2026 — screendance and dance film festival, Berlin, Germany. Screening of "1: Structure" (danza y arquitectura) as part of PEARLS, 10 September 2026, DOCK 11, Berlin.</p>
         <p>Official Selection: Festival Internacional de Videodança do RS — FIVRS 2026 — videodanza festival, Brazil. Exhibition at Museu de Arte do Paço (MAPA), Porto Alegre, 19 August – 9 October 2026, and at Museu de Arte Leopoldo Gotuzzo (Malg/UFPel), Pelotas, 17 September – 17 October 2026.</p>
         <p>Official Selection: OFF Curiosa — Muestra de Videodanza de Granada 2026 — videodanza festival, Granada, Spain. Screening Thursday 22 October 2026.</p>
-        <p>Official Selection: TJLAND FVO 2026 — TJ Land Queer Fest — videodanza and queer film festival. cuartofractal.com/tj-land-queer-fest/</p>
+        <p>Official Selection: TJLAND FIVQ 2026. cuartofractal.com/tj-land-queer-fest/</p>
         <p>Award: Concéntrico 12 — Premio Identidad y Ficción — for "2: El Plano Latente", dance and architecture in public space, Logroño, Spain.</p>
         <p>Keywords: danza y arquitectura, dance and architecture, videodanza, screendance, cuerpo y espacio, body and space, arquitectura y cuerpo, Marc Zaragoza, Barcelona, Dancing on Architecture.</p>
     </div>
@@ -247,44 +280,70 @@
                     <span class="i18n hidden" data-lang="ca">Dancing on Architecture és un col·lectiu de recerca artística de Marc Zaragoza, Roser Tutusaus i Tom Weksler que explora la relació entre el cos en moviment, l'arquitectura i el cinema.</span>
                     <span class="i18n hidden" data-lang="fr">Dancing on Architecture est un collectif de recherche artistique de Marc Zaragoza, Roser Tutusaus et Tom Weksler, explorant la relation entre le corps en mouvement, l'architecture et le cinéma.</span>
                     <span class="i18n hidden" data-lang="de">Dancing on Architecture ist ein künstlerisches Forschungskollektiv von Marc Zaragoza, Roser Tutusaus und Tom Weksler, das die Beziehung zwischen dem sich bewegenden Körper, der Architektur und dem Film erkundet.</span>
-                    <span class="i18n hidden" data-lang="zh">Dancing on Architecture 是由 Marc Zaragoza、Roser Tutusaus 与 Tom Weksler 组成的艺术研究集体，探索运动中的身体、建筑与电影之间的关系。</span>
+                    <span class="i18n hidden" data-lang="zh" lang="zh-Hant">Dancing on Architecture 是由 Marc Zaragoza、Roser Tutusaus 與 Tom Weksler 組成的藝術研究團隊，探索運動中的身體、建築與電影之間的關係。</span>
                     <span class="i18n hidden" data-lang="jp">Dancing on Architecture は、Marc Zaragoza、Roser Tutusaus、Tom Weksler による芸術研究コレクティブであり、動く身体、建築、映像の関係を探求している。</span>
-                </p>
-                <p style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: #000; margin-bottom: 12px;">
-                    Official Selection at <strong>POOL Movement Art Film Festival Berlin</strong>, <strong>Festival Internacional de Videodança do RS — FIVRS 2026</strong>, <strong>OFF Curiosa — Muestra de Videodanza de Granada</strong> and <strong>TJLAND FVO 2026</strong>
                 </p>
             </div>
 
-            <div class="popup-video-container">
+            <a class="popup-video-container popup-wintering" href="wintering.html">
+                <img src="wintering-dongju-01.jpg" alt="Mysterious Little Bay seen from the cliffs, Dongju, Matsu Islands">
+            </a>
+            <div class="popup-text-content">
+                <h2 class="popup-big">Wintering <span lang="zh-Hant">越冬</span></h2>
+                <p class="popup-sel i18n" data-lang="en">Selected for the 4th Matsu Biennial</p>
+                <p class="popup-sel i18n hidden" data-lang="es">Seleccionado para la 4ª Bienal de Matsu</p>
+                <p class="popup-sel i18n hidden" data-lang="ca">Seleccionat per a la 4a Biennal de Matsu</p>
+                <p class="popup-sel i18n hidden" data-lang="fr">Sélectionné pour la 4e Biennale de Matsu</p>
+                <p class="popup-sel i18n hidden" data-lang="de">Ausgewählt für die 4. Matsu-Biennale</p>
+                <p class="popup-sel i18n hidden" data-lang="zh" lang="zh-Hant">入選第四屆馬祖國際藝術島</p>
+                <p class="popup-sel i18n hidden" data-lang="jp" lang="ja">第4回馬祖ビエンナーレ選出</p>
+                <p class="i18n" data-lang="en">One of six projects chosen from 528 proposals from 82 countries.</p>
+                <p class="i18n hidden" data-lang="es">Uno de los seis proyectos elegidos entre 528 propuestas de 82 países.</p>
+                <p class="i18n hidden" data-lang="ca">Un dels sis projectes escollits entre 528 propostes de 82 països.</p>
+                <p class="i18n hidden" data-lang="fr">L'un des six projets retenus parmi 528 propositions venues de 82 pays.</p>
+                <p class="i18n hidden" data-lang="de">Eines von sechs Projekten, ausgewählt aus 528 Einreichungen aus 82 Ländern.</p>
+                <p class="i18n hidden" data-lang="zh" lang="zh-Hant">從82國、528件提案中選出的六件作品之一。</p>
+                <p class="i18n hidden" data-lang="jp" lang="ja">82か国528件の応募から選ばれた6作品の一つ。</p>
+                <p class="i18n" data-lang="en">A year danced across an island, in 72 stations. Dongju, Matsu Islands, 20 August to 7 November 2027.</p>
+                <p class="i18n hidden" data-lang="es">Un año bailado a través de una isla, en 72 estaciones. Dongju, islas Matsu, del 20 de agosto al 7 de noviembre de 2027.</p>
+                <p class="i18n hidden" data-lang="ca">Un any ballat a través d'una illa, en 72 estacions. Dongju, illes Matsu, del 20 d'agost al 7 de novembre de 2027.</p>
+                <p class="i18n hidden" data-lang="fr">Une année dansée à travers une île, en 72 stations. Dongju, îles Matsu, du 20 août au 7 novembre 2027.</p>
+                <p class="i18n hidden" data-lang="de">Ein Jahr, getanzt über eine Insel, in 72 Stationen. Dongju, Matsu-Inseln, 20. August bis 7. November 2027.</p>
+                <p class="i18n hidden" data-lang="zh" lang="zh-Hant">以七十二個站點，在一座島上舞過一年。馬祖東莒，2027年8月20日至11月7日。</p>
+                <p class="i18n hidden" data-lang="jp" lang="ja">72の地点で、島を渡りながら踊る一年。馬祖列島・東莒、2027年8月20日〜11月7日。</p>
+                <div class="doc-links">
+                    <a href="wintering.html"><span class="i18n" data-lang="en">Discover Wintering</span><span class="i18n hidden" data-lang="es">Ver Wintering</span><span class="i18n hidden" data-lang="ca">Veure Wintering</span><span class="i18n hidden" data-lang="fr">Découvrir Wintering</span><span class="i18n hidden" data-lang="de">Wintering entdecken</span><span class="i18n hidden" data-lang="zh" lang="zh-Hant">認識《越冬》</span><span class="i18n hidden" data-lang="jp" lang="ja">Winteringを見る</span></a>
+                    <a href="https://matsubiennial.tw/en/news/details/102" target="_blank" rel="noopener"><span class="i18n" data-lang="en">Official announcement</span><span class="i18n hidden" data-lang="es">Anuncio oficial</span><span class="i18n hidden" data-lang="ca">Anunci oficial</span><span class="i18n hidden" data-lang="fr">Annonce officielle</span><span class="i18n hidden" data-lang="de">Offizielle Bekanntgabe</span><span class="i18n hidden" data-lang="zh" lang="zh-Hant">官方公告</span><span class="i18n hidden" data-lang="jp" lang="ja">公式発表</span></a>
+                </div>
+                <p style="font-size: 10px; color: #595959; margin: 8px 0 0;">Photo © Matsu National Scenic Area Headquarters, Tourism Administration</p>
+            </div>
+
+            <div class="popup-video-container popup-structure">
                 <div class="popup-laurels">
-                    <img src="pool-laurel.png" alt="POOL Movement Art Film Festival Berlin — Official Selection">
-                    <img src="fivrs-laurel.png" alt="FIVRS 2026 — Seleção Oficial">
-                    <img src="OFF_Curiosa_SO_2026_blanco.png" alt="OFF Curiosa 2026 — Selección Oficial">
-                    <img src="tjland-laurel.png" alt="TJLAND FVO 2026 — Official Selection">
+                    <img src="pool-laurel.png" alt="POOL Movement Art Film Festival Berlin, Official Selection">
+                    <img src="fivrs-laurel.png" alt="FIVRS 2026, Seleção Oficial">
+                    <img src="OFF_Curiosa_SO_2026_blanco.png" alt="OFF Curiosa 2026, Selección Oficial">
+                    <img src="tjland-laurel.png" alt="TJLAND FIVQ 2026, Official Selection">
+                    <img src="mignolo-laurel.png" alt="Mignolo International Screendance Festival 2026, Official Selection">
+                    <img src="athens-laurel.png" alt="17th Athens Video Dance Project, Official Selection">
                 </div>
                 <video autoplay muted loop playsinline>
                     <source src="circle.mp4" type="video/mp4">
                     Your browser does not support the video tag.
                 </video>
             </div>
-
             <div class="popup-text-content">
                 <h2>1: Structure</h2>
-                <p><strong>"1: Structure"</strong> has been selected for <strong>POOL – Movement Art Film Festival Berlin</strong>, screening as part of PEARLS on 10 September 2026, 19:30, at DOCK 11, Berlin — and for the 7th <strong>Festival Internacional de Videodança do RS (FIVRS 2026)</strong>, on view at Museu de Arte do Paço (MAPA), Porto Alegre, 19 Aug – 9 Oct, and at Museu de Arte Leopoldo Gotuzzo (Malg/UFPel), Pelotas, 17 Sep – 17 Oct — and for <strong>OFF Curiosa, Muestra de Videodanza de Granada</strong>, screening on Thursday 22 October 2026 — and for <strong>TJLAND FVO 2026</strong>, TJ Land Queer Fest.</p>
-                <p>Thank you to all four festivals for the selection.</p>
-
+                <p class="popup-sel i18n" data-lang="en">Six official selections in 2026</p>
+                <p class="popup-sel i18n hidden" data-lang="es">Seis selecciones oficiales en 2026</p>
+                <p class="popup-sel i18n hidden" data-lang="ca">Sis seleccions oficials el 2026</p>
+                <p class="popup-sel i18n hidden" data-lang="fr">Six sélections officielles en 2026</p>
+                <p class="popup-sel i18n hidden" data-lang="de">Sechs offizielle Auswahlen 2026</p>
+                <p class="popup-sel i18n hidden" data-lang="zh" lang="zh-Hant">2026年入選六個影展</p>
+                <p class="popup-sel i18n hidden" data-lang="jp" lang="ja">2026年、6つの映画祭で公式選出</p>
+                <p>POOL Berlin, FIVRS, OFF Curiosa Granada, TJLAND FIVQ, Mignolo International Screendance Festival, 17th Athens Video Dance Project.</p>
                 <div class="doc-links">
-                    <a href="https://pool-festival.de/2026/08/16/dancing-on-architecture-1-structure/" target="_blank">View screening — POOL Berlin</a>
-                    <a href="https://pool-festival.de/programme-26/" target="_blank">Full programme — POOL Berlin</a>
-                    <a href="https://wp.ufpel.edu.br/fivrs/" target="_blank">FIVRS 2026</a>
-                    <a href="https://curiosashorts.es/" target="_blank">OFF Curiosa — Granada</a>
-                    <a href="https://cuartofractal.com/tj-land-queer-fest/" target="_blank">TJLAND FVO 2026</a>
-                </div>
-
-                <div class="popup-festival-logos">
-                    <img src="pool-festival-logo.jpg" alt="POOL Movement Art Film Festival Berlin">
-                    <img src="fivrs-festival-logo.jpg" alt="Festival Internacional de Videodança do RS — FIVRS">
-                    <img src="logo.jpg" alt="OFF Curiosa — Muestra de Videodanza de Granada">
+                    <a href="1-estructura.html"><span class="i18n" data-lang="en">See 1: Structure</span><span class="i18n hidden" data-lang="es">Ver 1: Estructura</span><span class="i18n hidden" data-lang="ca">Veure 1: Estructura</span><span class="i18n hidden" data-lang="fr">Voir 1: Structure</span><span class="i18n hidden" data-lang="de">1: Struktur ansehen</span><span class="i18n hidden" data-lang="zh" lang="zh-Hant">觀看 1: 結構</span><span class="i18n hidden" data-lang="jp" lang="ja">1: 構造を見る</span></a>
                 </div>
             </div>
         </div>
@@ -320,7 +379,7 @@
         <div class="manifesto-text i18n hidden" data-lang="ca">Una recerca artística en curs que explora la interacció entre el cos en moviment, l'entorn construït i el paisatge natural a través de la coreografia, l'arquitectura i el cinema.</div>
         <div class="manifesto-text i18n hidden" data-lang="fr">Une recherche artistique en cours explorant les interactions entre le corps en mouvement, l'environnement construit et le paysage naturel à travers la chorégraphie, l'architecture et le cinéma.</div>
         <div class="manifesto-text i18n hidden" data-lang="de">Eine laufende künstlerische Forschung und Praxis, die das Zusammenspiel zwischen dem sich bewegenden Körper, der gebauten Umwelt und der natürlichen Landschaft durch Choreografie, Architektur und Film erkundet.</div>
-        <div class="manifesto-text i18n hidden" data-lang="zh">一项持续进行的艺术研究与实践，通过编舞、建筑与电影探索运动中的身体、建成环境与自然景观之间的相互作用。</div>
+        <div class="manifesto-text i18n hidden" data-lang="zh" lang="zh-Hant">一項持續進行的藝術研究與實踐，透過編舞、建築與電影探索運動中的身體、建成環境與自然景觀之間的相互作用。</div>
         <div class="manifesto-text i18n hidden" data-lang="jp">動く身体、建てられた環境、自然の風景のあいだの相互作用を、振付、建築、映像を通じて探求する継続的な芸術的研究と実践。</div>
 
         <!-- TEAM / STATEMENT -->
@@ -374,15 +433,15 @@
             <strong>3 : Das Natürliche.</strong> Der Körper, aufgenommen von der Landschaft. Der Maßstab, in dem der Mensch aufhört, Maß zu sein.</p>
             <p>Die Aufzeichnung ersetzt nicht das Ereignis: Was zwischen Körper und Raum geschieht, wiederholt sich nicht und lässt sich nicht korrigieren.</p>
         </div>
-        <div class="description-content i18n hidden" data-lang="zh">
+        <div class="description-content i18n hidden" data-lang="zh" lang="zh-Hant">
             <p><strong>Dancing on Architecture</strong></p>
-            <p>Dancing on Architecture 是一种跨学科实践，立足于建筑、编舞与动态影像的交汇处。</p>
-            <p>由 <strong>Marc Zaragoza</strong>、<strong>Roser Tutusaus</strong> 和 <strong>Tom Weksler</strong> 构思并统筹，该集体汇聚了建筑师、舞者与影像创作者，共同展开一项探究：建成环境与动态身体之间的关系。两位表演者，他们的身体成为测量、激活与揭示空间的唯一工具。</p>
-            <p>项目分为三种尺度：</p>
-            <p><strong>1 : 亲密尺度。</strong>身体与建筑。亲密作为空间的协商。<br>
-            <strong>2 : 公民尺度。</strong>身体处于公共空间。人群作为集体结构。<br>
-            <strong>3 : 自然尺度。</strong>身体被风景吸纳。在这一尺度上，人不再是尺度本身。</p>
-            <p>记录并不能替代事件本身：发生在身体与空间之间的事，无法重复，也无法修正。</p>
+            <p>Dancing on Architecture 是一種跨學科實踐，立足於建築、編舞與動態影像的交匯處。</p>
+            <p>由 <strong>Marc Zaragoza</strong>、<strong>Roser Tutusaus</strong> 和 <strong>Tom Weksler</strong> 構思並統籌，團隊匯聚了建築師、舞者與影像創作者，共同展開一項探究：建成環境與動態身體之間的關係。兩位表演者，他們的身體成為測量、活化與揭示空間的唯一工具。</p>
+            <p>計畫分為三種尺度：</p>
+            <p><strong>1 : 親密尺度。</strong>身體與建築。親密作為空間的協商。<br>
+            <strong>2 : 公民尺度。</strong>身體處於公共空間。人群作為集體結構。<br>
+            <strong>3 : 自然尺度。</strong>身體被風景吸納。在這一尺度上，人不再是尺度本身。</p>
+            <p>記錄並不能替代事件本身：發生在身體與空間之間的事，無法重複，也無法修正。</p>
         </div>
         <div class="description-content i18n hidden" data-lang="jp">
             <p><strong>Dancing on Architecture</strong></p>
@@ -405,7 +464,7 @@
                 <div class="triad-label i18n hidden" data-lang="ca">1: Estructura — escala íntima</div>
                 <div class="triad-label i18n hidden" data-lang="fr">1: Structure — échelle intime</div>
                 <div class="triad-label i18n hidden" data-lang="de">1: Struktur — intime Maßstäblichkeit</div>
-                <div class="triad-label i18n hidden" data-lang="zh">1: 结构 — 亲密尺度</div>
+                <div class="triad-label i18n hidden" data-lang="zh" lang="zh-Hant">1: 結構 — 親密尺度</div>
                 <div class="triad-label i18n hidden" data-lang="jp">1: 構造 — 親密なスケール</div>
             </a>
             <a href="2-plano-latente.html" class="triad-tile">
@@ -415,7 +474,7 @@
                 <div class="triad-label i18n hidden" data-lang="ca">2: El Pla Latent — espai públic</div>
                 <div class="triad-label i18n hidden" data-lang="fr">2: Le Plan Latent — espace public</div>
                 <div class="triad-label i18n hidden" data-lang="de">2: Die Latente Ebene — öffentlicher Raum</div>
-                <div class="triad-label i18n hidden" data-lang="zh">2: 潜在之面 — 公共空间</div>
+                <div class="triad-label i18n hidden" data-lang="zh" lang="zh-Hant">2: 潛在之面 — 公共空間</div>
                 <div class="triad-label i18n hidden" data-lang="jp">2: 潜在する図面 — 公共空間</div>
             </a>
             <a href="3-paisaje.html" class="triad-tile">
@@ -425,9 +484,13 @@
                 <div class="triad-label i18n hidden" data-lang="ca">3: Paisatge — en desenvolupament</div>
                 <div class="triad-label i18n hidden" data-lang="fr">3: Paysage — en développement</div>
                 <div class="triad-label i18n hidden" data-lang="de">3: Landschaft — in Entwicklung</div>
-                <div class="triad-label i18n hidden" data-lang="zh">3: 风景 — 研发中</div>
+                <div class="triad-label i18n hidden" data-lang="zh" lang="zh-Hant">3: 風景 — 發展中</div>
                 <div class="triad-label i18n hidden" data-lang="jp">3: 風景 — 開発中</div>
             </a>
+        </div>
+
+        <div style="grid-column: 1 / span 12; margin: -40px 0 60px;">
+            <a href="wintering.html" class="link-cta" style="font-size: 11px;"><span class="i18n" data-lang="en">3: Wintering, selected for the 4th Matsu Biennial</span><span class="i18n hidden" data-lang="es">3: Wintering, seleccionado para la 4ª Bienal de Matsu</span><span class="i18n hidden" data-lang="ca">3: Wintering, seleccionat per a la 4a Biennal de Matsu</span><span class="i18n hidden" data-lang="fr">3: Wintering, sélectionné pour la 4e Biennale de Matsu</span><span class="i18n hidden" data-lang="de">3: Wintering, ausgewählt für die 4. Matsu-Biennale</span><span class="i18n hidden" data-lang="zh" lang="zh-Hant">3:《越冬》，入選第四屆馬祖國際藝術島</span><span class="i18n hidden" data-lang="jp" lang="ja">3: Wintering, 第4回馬祖ビエンナーレ選出</span></a>
         </div>
 
         <footer>

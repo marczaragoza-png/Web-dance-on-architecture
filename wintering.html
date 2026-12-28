@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wintering 越冬 | 4th Matsu Biennial | Dancing on Architecture</title>
+    <meta name="description" content="Wintering 越冬, a videodance by Dancing on Architecture for the 4th Matsu Biennial: one year danced across the island of Dongju, Matsu Islands, in 72 stations.">
+    <link rel="canonical" href="https://dancing-on-architecture.org/wintering.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Wintering 越冬 | Dancing on Architecture">
+    <meta property="og:description" content="Wintering 越冬, a videodance by Dancing on Architecture for the 4th Matsu Biennial: one year danced across the island of Dongju, Matsu Islands, in 72 stations.">
+    <meta property="og:image" content="https://dancing-on-architecture.org/wintering-dongju-01.jpg">
+    <meta property="og:url" content="https://dancing-on-architecture.org/wintering.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Wintering", "alternateName": "越冬", "description": "Wintering 越冬, a videodance by Dancing on Architecture for the 4th Matsu Biennial: one year danced across the island of Dongju, Matsu Islands, in 72 stations.", "url": "https://dancing-on-architecture.org/wintering.html", "image": "https://dancing-on-architecture.org/wintering-dongju-01.jpg", "creator": [{"@type": "Person", "name": "Marc Zaragoza"}, {"@type": "Person", "name": "Roser Tutusaus"}, {"@type": "Person", "name": "Tom Weksler"}], "isPartOf": {"@id": "https://dancing-on-architecture.org/#project"}}</script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .w-head { grid-column: 1 / span 12; margin-bottom: 32px; }
+        .w-title { font-size: clamp(48px, 11vw, 150px); font-weight: 900; line-height: .95; letter-spacing: -.04em; }
+        .w-title span { font-weight: 400; letter-spacing: 0; font-size: .72em; white-space: nowrap; }
+        .w-sel { font-size: 13px; font-weight: 600; margin-top: 16px; }
+        .w-six { font-size: 13px; margin-bottom: 16px; }
+        .w-ann { font-size: 11px; margin-bottom: 0; }
+        .w-map { grid-column: 1 / span 8; margin-bottom: 100px; }
+        .w-map svg { width: 100%; height: auto; display: block; cursor: crosshair; }
+        .w-map .w { fill: none; stroke: #000; stroke-width: 13; }
+        .w-map .d { stroke-dasharray: 48 30; }
+        .w-map .st circle { fill: #fff; stroke: #000; stroke-width: 11; }
+        .w-map text { font: 600 86px Inter, 'Noto Sans TC', sans-serif; }
+        #now { fill: var(--accent); stroke: #000; stroke-width: 14; }
+        .w-read { grid-column: 9 / span 4; align-self: center; margin-bottom: 100px; }
+        .w-num { font-size: 64px; font-weight: 900; line-height: 1; letter-spacing: -.04em; font-variant-numeric: tabular-nums; }
+        .w-zh { font-size: 28px; margin-top: 12px; font-family: 'Noto Sans TC', sans-serif; }
+        .w-en { font-size: 18px; line-height: 1.3; margin-top: 4px; min-height: 2.6em; }
+        .w-date, .w-hint, .w-cap { font-size: 12px; color: #595959; margin-top: 8px; }
+        .w-read input { width: 100%; height: 44px; accent-color: #000; margin-top: 16px; display: block; }
+        .w-photos { grid-column: 1 / span 12; display: grid; grid-template-columns: 1fr 1fr; gap: var(--grid-gap); margin-bottom: 80px; }
+        .w-photos img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block; filter: grayscale(100%); transition: filter .8s ease; }
+        .w-photos img:hover { filter: none; }
+        .meta-row .meta-item { font-size: 11px; }
+        footer { grid-template-columns: repeat(3, 1fr); }
+        @media (max-width: 900px) {
+            body { padding: 32px 20px; }
+            .manifesto-text, .description-content { margin-bottom: 56px; }
+            .hero-image { margin-bottom: 48px; }
+            .w-map { margin-bottom: 24px; } .w-read { margin-bottom: 64px; }
+            .w-map text { font-size: 125px; }
+            .w-photos { grid-template-columns: 1fr; }
+            footer { grid-template-columns: 1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="grid">
+        <header>
+            <h1>Dancing on Architecture</h1>
+            <nav class="lang-switch" aria-label="Navigation and language">
+                <a href="index.html" class="nav-link" title="Home — Dance and Architecture">0:</a>
+                <a href="1-estructura.html" class="nav-link" title="1: Structure — screendance, dance and architecture at intimate scale">1:</a>
+                <a href="2-plano-latente.html" class="nav-link" title="2: El Plano Latente — dance and architecture in public space">2:</a>
+                <a href="3-paisaje.html" class="nav-link active" title="3: Landscape — dance and architecture at natural scale">3:</a>
+                <span class="nav-divider">|</span>
+                <span onclick="setLang('en', event)" data-setlang="en" class="lang-option active">EN</span>
+                <span onclick="setLang('es', event)" data-setlang="es" class="lang-option">ES</span>
+                <span onclick="setLang('ca', event)" data-setlang="ca" class="lang-option">CA</span>
+                <span onclick="setLang('fr', event)" data-setlang="fr" class="lang-option">FR</span>
+                <span onclick="setLang('de', event)" data-setlang="de" class="lang-option">DE</span>
+                <span onclick="setLang('zh', event)" data-setlang="zh" class="lang-option">ZH</span>
+                <span onclick="setLang('jp', event)" data-setlang="jp" class="lang-option">JP</span>
+            </nav>
+        </header>
+
+        <div class="w-head">
+            <h2 class="w-title">Wintering <span lang="zh-Hant">越冬</span></h2>
+            <p class="w-sel i18n" data-lang="en">Selected for the 4th Matsu Biennial</p>
+            <p class="w-sel i18n hidden" data-lang="es">Seleccionado para la 4ª Bienal de Matsu</p>
+            <p class="w-sel i18n hidden" data-lang="ca">Seleccionat per a la 4a Biennal de Matsu</p>
+            <p class="w-sel i18n hidden" data-lang="fr">Sélectionné pour la 4e Biennale de Matsu</p>
+            <p class="w-sel i18n hidden" data-lang="de">Ausgewählt für die 4. Matsu-Biennale</p>
+            <p class="w-sel i18n hidden" data-lang="zh" lang="zh-Hant">入選第四屆馬祖國際藝術島</p>
+            <p class="w-sel i18n hidden" data-lang="jp" lang="ja">第4回馬祖ビエンナーレ選出</p>
+            <p class="w-six i18n" data-lang="en">One of six projects chosen from 528 proposals from 82 countries.</p>
+            <p class="w-six i18n hidden" data-lang="es">Uno de los seis proyectos elegidos entre 528 propuestas de 82 países.</p>
+            <p class="w-six i18n hidden" data-lang="ca">Un dels sis projectes escollits entre 528 propostes de 82 països.</p>
+            <p class="w-six i18n hidden" data-lang="fr">L'un des six projets retenus parmi 528 propositions venues de 82 pays.</p>
+            <p class="w-six i18n hidden" data-lang="de">Eines von sechs Projekten, ausgewählt aus 528 Einreichungen aus 82 Ländern.</p>
+            <p class="w-six i18n hidden" data-lang="zh" lang="zh-Hant">從82國、528件提案中選出的六件作品之一。</p>
+            <p class="w-six i18n hidden" data-lang="jp" lang="ja">82か国528件の応募から選ばれた6作品の一つ。</p>
+            <a href="https://matsubiennial.tw/en/news/details/102" target="_blank" rel="noopener" class="link-cta w-ann"><span class="i18n" data-lang="en">Official announcement</span><span class="i18n hidden" data-lang="es">Anuncio oficial</span><span class="i18n hidden" data-lang="ca">Anunci oficial</span><span class="i18n hidden" data-lang="fr">Annonce officielle</span><span class="i18n hidden" data-lang="de">Offizielle Bekanntgabe</span><span class="i18n hidden" data-lang="zh" lang="zh-Hant">官方公告</span><span class="i18n hidden" data-lang="jp" lang="ja">公式発表</span></a>
+        </div>
+
+        <div class="hero-image">
+            <img src="wintering-dongju-01.jpg" alt="Mysterious Little Bay seen from the cliffs, Dongju, Matsu Islands">
+        </div>
+
+        <div class="manifesto-text i18n" data-lang="en">Summer in Fuzheng, winter in Dapu. An old saying of Dongju, read as a house with two rooms and a corridor the length of an island.</div>
+        <div class="manifesto-text i18n hidden" data-lang="es">Verano en Fuzheng, invierno en Dapu. Un antiguo dicho de Dongju, leído como una casa con dos habitaciones y un pasillo tan largo como la isla.</div>
+        <div class="manifesto-text i18n hidden" data-lang="ca">Estiu a Fuzheng, hivern a Dapu. Una antiga dita de Dongju, llegida com una casa amb dues habitacions i un passadís tan llarg com l'illa.</div>
+        <div class="manifesto-text i18n hidden" data-lang="fr">L'été à Fuzheng, l'hiver à Dapu. Un vieux dicton de Dongju, lu comme une maison à deux pièces, avec un couloir de la longueur de l'île.</div>
+        <div class="manifesto-text i18n hidden" data-lang="de">Sommer in Fuzheng, Winter in Dapu. Eine alte Redensart aus Dongju, gelesen als Haus mit zwei Zimmern und einem Flur, so lang wie die Insel.</div>
+        <div class="manifesto-text i18n hidden" data-lang="zh" lang="zh-Hant">夏福正，冬大埔。我們把東莒的這句老話，讀成一座有兩個房間的房子，而走廊就是整座島。</div>
+        <div class="manifesto-text i18n hidden" data-lang="jp" lang="ja">夏は福正、冬は大埔。東莒に伝わる古い言葉を、二つの部屋と、島の長さの廊下をもつ一軒の家として読む。</div>
+
+        <div class="w-map">
+            <svg id="score" viewBox="130 90 3740 3560" role="img" aria-label="Wintering: 72 stations on two walks across Dongju, between Fuzheng and Dapu">
+<path d="M2863 936 C2845 954 2804 1043 2756 1049 C2707 1054 2620 1009 2570 969 C2519 928 2487 860 2451 806 C2414 751 2400 671 2350 643 C2299 614 2214 640 2146 635 C2077 630 2003 600 1940 613 C1876 625 1820 677 1763 711 C1705 744 1626 764 1596 816 C1566 867 1581 953 1583 1022 C1584 1090 1596 1158 1606 1227 C1615 1295 1626 1363 1641 1431 C1655 1498 1693 1569 1692 1631 C1690 1692 1672 1751 1634 1798 C1595 1844 1508 1863 1462 1911 C1415 1958 1391 2028 1353 2085 C1314 2141 1286 2214 1233 2249 C1179 2283 1099 2281 1032 2294 C964 2306 887 2298 828 2322 C768 2345 716 2385 675 2434 C633 2482 617 2557 580 2614 C542 2670 486 2714 450 2772 C413 2829 386 2894 360 2958 C334 3021 310 3086 294 3153 C277 3219 271 3288 260 3356 C248 3423 207 3541 226 3558 C244 3574 324 3498 370 3455 C415 3411 449 3340 499 3295 C549 3249 617 3224 670 3182 C722 3139 769 3088 816 3038 C862 2987 902 2929 949 2879 C995 2828 1044 2780 1094 2733 C1144 2686 1192 2634 1249 2597 C1305 2559 1367 2520 1432 2506 C1496 2491 1586 2499 1634 2511 C1681 2522 1680 2562 1715 2574 C1750 2586 1822 2581 1844 2583" class="w"/><path d="M1844 2583 C1855 2566 1887 2515 1915 2484 C1942 2452 1973 2421 2007 2395 C2040 2368 2077 2347 2114 2325 C2150 2302 2189 2282 2226 2262 C2262 2241 2311 2234 2335 2204 C2358 2173 2357 2122 2367 2081 C2376 2039 2378 1994 2393 1955 C2407 1915 2432 1879 2456 1844 C2479 1808 2500 1768 2533 1743 C2565 1717 2609 1704 2650 1690 C2690 1675 2734 1670 2774 1654 C2813 1637 2846 1609 2885 1591 C2923 1573 2969 1569 3004 1546 C3038 1522 3062 1484 3090 1452 C3117 1419 3140 1382 3168 1351 C3196 1319 3233 1295 3258 1261 C3282 1226 3300 1186 3313 1146 C3325 1105 3315 1058 3331 1020 C3346 981 3378 948 3405 915 C3431 881 3460 850 3488 818 C3515 785 3543 754 3568 719 C3592 684 3613 645 3633 608 C3653 570 3668 531 3688 493 C3707 455 3739 419 3748 380 C3756 341 3757 288 3737 259 C3716 229 3664 212 3624 202 C3584 191 3533 186 3497 198 C3461 209 3425 236 3408 269 C3390 301 3409 359 3392 395 C3374 430 3331 452 3301 482 C3270 511 3238 541 3210 573 C3181 604 3161 643 3131 672 C3100 700 3052 714 3026 746 C2999 777 2997 828 2973 861 C2948 894 2897 931 2879 944 C2860 956 2865 937 2863 936" class="w d"/>
+<g class="st"><circle cx="2756" cy="1049" r="27"/><circle cx="2570" cy="969" r="27"/><circle cx="2451" cy="806" r="27"/><circle cx="2350" cy="643" r="27"/><circle cx="2146" cy="635" r="27"/><circle cx="1940" cy="613" r="27"/><circle cx="1763" cy="711" r="27"/><circle cx="1596" cy="816" r="27"/><circle cx="1583" cy="1022" r="27"/><circle cx="1606" cy="1227" r="27"/><circle cx="1641" cy="1431" r="27"/><circle cx="1692" cy="1631" r="27"/><circle cx="1634" cy="1798" r="27"/><circle cx="1462" cy="1911" r="27"/><circle cx="1353" cy="2085" r="27"/><circle cx="1233" cy="2249" r="27"/><circle cx="1032" cy="2294" r="27"/><circle cx="828" cy="2322" r="27"/><circle cx="675" cy="2434" r="27"/><circle cx="580" cy="2614" r="27"/><circle cx="450" cy="2772" r="27"/><circle cx="360" cy="2958" r="27"/><circle cx="294" cy="3153" r="27"/><circle cx="260" cy="3356" r="27"/><circle cx="226" cy="3558" r="27"/><circle cx="370" cy="3455" r="27"/><circle cx="499" cy="3295" r="27"/><circle cx="670" cy="3182" r="27"/><circle cx="816" cy="3038" r="27"/><circle cx="949" cy="2879" r="27"/><circle cx="1094" cy="2733" r="27"/><circle cx="1249" cy="2597" r="27"/><circle cx="1432" cy="2506" r="27"/><circle cx="1634" cy="2511" r="27"/><circle cx="1715" cy="2574" r="27"/><circle cx="1915" cy="2484" r="27"/><circle cx="2007" cy="2395" r="27"/><circle cx="2114" cy="2325" r="27"/><circle cx="2226" cy="2262" r="27"/><circle cx="2335" cy="2204" r="27"/><circle cx="2367" cy="2081" r="27"/><circle cx="2393" cy="1955" r="27"/><circle cx="2456" cy="1844" r="27"/><circle cx="2533" cy="1743" r="27"/><circle cx="2650" cy="1690" r="27"/><circle cx="2774" cy="1654" r="27"/><circle cx="2885" cy="1591" r="27"/><circle cx="3004" cy="1546" r="27"/><circle cx="3090" cy="1452" r="27"/><circle cx="3168" cy="1351" r="27"/><circle cx="3258" cy="1261" r="27"/><circle cx="3313" cy="1146" r="27"/><circle cx="3331" cy="1020" r="27"/><circle cx="3405" cy="915" r="27"/><circle cx="3488" cy="818" r="27"/><circle cx="3568" cy="719" r="27"/><circle cx="3633" cy="608" r="27"/><circle cx="3688" cy="493" r="27"/><circle cx="3748" cy="380" r="27"/><circle cx="3737" cy="259" r="27"/><circle cx="3624" cy="202" r="27"/><circle cx="3497" cy="198" r="27"/><circle cx="3408" cy="269" r="27"/><circle cx="3392" cy="395" r="27"/><circle cx="3301" cy="482" r="27"/><circle cx="3210" cy="573" r="27"/><circle cx="3131" cy="672" r="27"/><circle cx="3026" cy="746" r="27"/><circle cx="2973" cy="861" r="27"/><circle cx="2879" cy="944" r="27"/></g>
+<rect x="2815" y="888" width="96" height="96"/><rect x="1796" y="2535" width="96" height="96"/>
+<text x="3050" y="1240" text-anchor="end">Fuzheng 福正</text><text x="1800" y="2790">Dapu 大埔</text>
+<circle id="now" cx="2863" cy="936" r="74"/></svg>
+            <p class="w-cap i18n" data-lang="en">72 stations, one line. Solid: summer to winter. Dashed: winter to summer.</p>
+            <p class="w-cap i18n hidden" data-lang="es">72 estaciones, una línea. Continua: de verano a invierno. Discontinua: de invierno a verano.</p>
+            <p class="w-cap i18n hidden" data-lang="ca">72 estacions, una línia. Contínua: d'estiu a hivern. Discontínua: d'hivern a estiu.</p>
+            <p class="w-cap i18n hidden" data-lang="fr">72 stations, une ligne. Trait plein : de l'été à l'hiver. Pointillé : de l'hiver à l'été.</p>
+            <p class="w-cap i18n hidden" data-lang="de">72 Stationen, eine Linie. Durchgezogen: Sommer bis Winter. Gestrichelt: Winter bis Sommer.</p>
+            <p class="w-cap i18n hidden" data-lang="zh" lang="zh-Hant">七十二站，一條線。實線：由夏入冬。虛線：由冬入夏。</p>
+            <p class="w-cap i18n hidden" data-lang="jp" lang="ja">72の地点、一本の線。実線：夏から冬へ。破線：冬から夏へ。</p>
+        </div>
+        <div class="w-read">
+            <div class="w-num" id="n">1</div>
+            <div class="w-zh" id="z" lang="zh-Hant">鹿角解</div>
+            <div class="w-en" id="e" lang="en">Deer shed their antlers</div>
+            <div class="w-date" id="t" lang="en">21–26 Jun</div>
+            <input type="range" id="year" min="1" max="72" value="1" aria-label="Station, 1 to 72">
+            <p class="w-hint i18n" data-lang="en">Move along the year</p>
+            <p class="w-hint i18n hidden" data-lang="es">Recorre el año</p>
+            <p class="w-hint i18n hidden" data-lang="ca">Recorre l'any</p>
+            <p class="w-hint i18n hidden" data-lang="fr">Parcourir l'année</p>
+            <p class="w-hint i18n hidden" data-lang="de">Durch das Jahr gehen</p>
+            <p class="w-hint i18n hidden" data-lang="zh" lang="zh-Hant">走過一年</p>
+            <p class="w-hint i18n hidden" data-lang="jp" lang="ja">一年をたどる</p>
+        </div>
+
+        <div class="description-content i18n" data-lang="en"><p>Families who lived by fishing spent the summer in Fuzheng, close to the fishing grounds. When the northeast monsoon came down, they moved to Dapu, sheltered by its hills.</p><p><em>Wintering</em> compresses one year into one journey. Two dancers cross Dongju twice, from summer to winter and back, along a loop of 72 stations. At each one they dance one of the 72 hou (七十二候), the five-day periods of the traditional calendar, whose names record what happens in the world: crickets dwell in the walls, hibernating insects seal their doors, earthworms curl up.</p><p>It will be filmed around the summer solstice of 2027: a winter danced in full summer. The journey becomes a videodance, a documentary and a map of the score that visitors can walk. Nothing is installed or left on the island.</p></div>
+        <div class="description-content i18n hidden" data-lang="es"><p>Las familias que vivían de la pesca pasaban el verano en Fuzheng, cerca de los caladeros. Cuando llegaba el monzón del noreste, se trasladaban a Dapu, al abrigo de sus colinas.</p><p><em>Wintering</em> comprime un año en un viaje. Dos bailarines cruzan Dongju dos veces, del verano al invierno y de vuelta, en un recorrido de 72 estaciones. En cada una bailan uno de los 72 hou (七十二候), los periodos de cinco días del calendario tradicional, cuyos nombres registran lo que ocurre en el mundo: los grillos habitan los muros, los insectos que hibernan sellan sus puertas, las lombrices se enroscan.</p><p>Se filmará alrededor del solsticio de verano de 2027: un invierno bailado en pleno verano. El viaje se convierte en una videodanza, un documental y un mapa de la partitura que el público puede recorrer. No se instala ni se deja nada en la isla.</p></div>
+        <div class="description-content i18n hidden" data-lang="ca"><p>Les famílies que vivien de la pesca passaven l'estiu a Fuzheng, a prop dels caladors. Quan arribava el monsó del nord-est, es traslladaven a Dapu, a recer dels seus turons.</p><p><em>Wintering</em> comprimeix un any en un viatge. Dos ballarins travessen Dongju dues vegades, de l'estiu a l'hivern i de tornada, en un recorregut de 72 estacions. A cadascuna ballen un dels 72 hou (七十二候), els períodes de cinc dies del calendari tradicional, els noms dels quals registren el que passa al món: els grills habiten els murs, els insectes que hibernen segellen les portes, els cucs de terra s'enrosquen.</p><p>Es filmarà al voltant del solstici d'estiu de 2027: un hivern ballat en ple estiu. El viatge esdevé una videodansa, un documental i un mapa de la partitura que el públic pot recórrer. No s'instal·la ni es deixa res a l'illa.</p></div>
+        <div class="description-content i18n hidden" data-lang="fr"><p>Les familles qui vivaient de la pêche passaient l'été à Fuzheng, près des zones de pêche. Quand arrivait la mousson du nord-est, elles s'installaient à Dapu, à l'abri de ses collines.</p><p><em>Wintering</em> condense une année en un seul voyage. Deux danseurs traversent Dongju deux fois, de l'été à l'hiver et retour, sur une boucle de 72 stations. À chacune, ils dansent l'un des 72 hou (七十二候), les périodes de cinq jours du calendrier traditionnel, dont les noms consignent ce qui arrive dans le monde : les grillons habitent les murs, les insectes en hibernation scellent leurs portes, les vers de terre s'enroulent.</p><p>Le tournage aura lieu autour du solstice d'été 2027 : un hiver dansé en plein été. Le voyage devient une vidéodanse, un documentaire et une carte de la partition que le public peut parcourir. Rien n'est installé ni laissé sur l'île.</p></div>
+        <div class="description-content i18n hidden" data-lang="de"><p>Familien, die vom Fischfang lebten, verbrachten den Sommer in Fuzheng, nahe den Fanggründen. Kam der Nordostmonsun, zogen sie nach Dapu, in den Schutz seiner Hügel.</p><p><em>Wintering</em> verdichtet ein Jahr zu einer Reise. Zwei Tanzende durchqueren Dongju zweimal, vom Sommer in den Winter und zurück, auf einem Rundweg mit 72 Stationen. An jeder tanzen sie einen der 72 hou (七十二候), der Fünf-Tage-Abschnitte des traditionellen Kalenders, deren Namen festhalten, was in der Welt geschieht: Grillen wohnen in den Mauern, überwinternde Insekten versiegeln ihre Türen, Regenwürmer rollen sich ein.</p><p>Gedreht wird um die Sommersonnenwende 2027: ein Winter, getanzt im Hochsommer. Aus der Reise entstehen ein Videotanz, ein Dokumentarfilm und eine Karte der Partitur, die das Publikum abgehen kann. Auf der Insel wird nichts installiert oder zurückgelassen.</p></div>
+        <div class="description-content i18n hidden" data-lang="zh" lang="zh-Hant"><p>早年以捕魚維生的島民，夏天住在靠近漁場的福正；東北季風吹起時，便遷往有山丘屏障的大埔。</p><p>《越冬》將一年濃縮為一趟旅程：兩位舞者沿環島路線往返東莒，從夏天走到冬天，再走回夏天。在七十二個站點，各跳一段舞，每一段對應傳統曆法中為期五天的一「候」。這些名稱記錄著世間發生的事：蟋蟀居壁，蟄蟲坯戶，蚯蚓結。</p><p>影片將於2027年夏至前後拍攝：在盛夏裡跳一個冬天。這趟旅程將成為舞蹈影像、紀錄片，以及一張供觀眾自行走讀的舞譜地圖；島上不留下任何物件。</p></div>
+        <div class="description-content i18n hidden" data-lang="jp" lang="ja"><p>漁で暮らす家族は、夏を漁場に近い福正で過ごし、北東の季節風が吹くと、丘に守られた大埔へ移った。</p><p>『Wintering（越冬）』は、一年を一つの旅に凝縮する。二人のダンサーが、夏から冬へ、そして再び夏へと、72の地点を結ぶ道をたどって東莒を往復する。それぞれの地点で、伝統的な暦の五日ごとの区分である七十二候の一つを踊る。その名は、世界に起こることを記録している。蟋蟀が壁に棲み、冬ごもりの虫が戸を閉ざし、蚯蚓が身を丸める。</p><p>撮影は2027年の夏至の頃に行われる。真夏に踊られる冬である。旅は、ビデオダンス、ドキュメンタリー、そして観客が歩くことのできるスコアの地図となる。島には何も設置せず、何も残さない。</p></div>
+
+        <div class="w-photos">
+            <img src="wintering-dongju-02.jpg" loading="lazy" alt="Dapu village above the sea, Dongju, Matsu Islands">
+            <img src="wintering-dongju-03.jpg" loading="lazy" alt="Mysterious Little Bay between granite cliffs, Dongju, Matsu Islands">
+        </div>
+
+        <div class="meta-row">
+            <div class="meta-item"><span>Biennial</span><a href="https://matsubiennial.tw/en/news/details/102" target="_blank" rel="noopener">4th Matsu Biennial</a></div>
+            <div class="meta-item"><span>Dates</span>20 Aug – 7 Nov 2027</div>
+            <div class="meta-item"><span>Place</span>Dongju 東莒, Matsu Islands 馬祖</div>
+            <div class="meta-item"><span>Dance</span>Roser Tutusaus, Tom Weksler</div>
+            <div class="meta-item"><span>Concept and geometry</span>Marc Zaragoza</div>
+            <div class="meta-item"><span>Format</span>Videodance, documentary, map</div>
+            <div class="meta-item"><span>Photographs</span><a href="https://matsu-nsa.gov.tw/en-US/attractions/1491" target="_blank" rel="noopener">© Matsu National Scenic Area Headquarters, Tourism Administration</a></div>
+        </div>
+
+        <footer>
+            <div class="footer-col">
+                <h4>Status</h4>
+                <p>In development<br>Dongju, Matsu Islands / 2027</p>
+            </div>
+            <div class="footer-col">
+                <h4>Network</h4>
+                <p><a href="https://www.m-i-r-a.com/" target="_blank">m-i-r-a arquitectura</a><br>
+                <a href="https://www.poeticabeligerante.org/" target="_blank">Poética Beligerante</a><br>
+                <a href="https://www.wondergroundcompany.com/" target="_blank">Wonderground</a></p>
+            </div>
+            <div class="footer-col">
+                <h4>Inquiry</h4>
+                <p><a href="mailto:marc.zaragoza@m-i-r-a.com">marc.zaragoza@m-i-r-a.com</a></p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="common.js"></script>
+    <script>
+    (function () {
+        var P = [[2863,936],[2756,1049],[2570,969],[2451,806],[2350,643],[2146,635],[1940,613],[1763,711],[1596,816],[1583,1022],[1606,1227],[1641,1431],[1692,1631],[1634,1798],[1462,1911],[1353,2085],[1233,2249],[1032,2294],[828,2322],[675,2434],[580,2614],[450,2772],[360,2958],[294,3153],[260,3356],[226,3558],[370,3455],[499,3295],[670,3182],[816,3038],[949,2879],[1094,2733],[1249,2597],[1432,2506],[1634,2511],[1715,2574],[1844,2583],[1915,2484],[2007,2395],[2114,2325],[2226,2262],[2335,2204],[2367,2081],[2393,1955],[2456,1844],[2533,1743],[2650,1690],[2774,1654],[2885,1591],[3004,1546],[3090,1452],[3168,1351],[3258,1261],[3313,1146],[3331,1020],[3405,915],[3488,818],[3568,719],[3633,608],[3688,493],[3748,380],[3737,259],[3624,202],[3497,198],[3408,269],[3392,395],[3301,482],[3210,573],[3131,672],[3026,746],[2973,861],[2879,944]];
+        var H = [["鹿角解","Deer shed their antlers","21–26 Jun"],["蜩始鳴","Cicadas begin to sing","27 Jun–1 Jul"],["半夏生","Crow-dipper sprouts","2–6 Jul"],["溫風至","Warm winds arrive","7–11 Jul"],["蟋蟀居壁","Crickets dwell in the walls","12–17 Jul"],["鷹始摯","Hawks begin to strike","18–22 Jul"],["腐草為螢","Rotting grass becomes fireflies","23–27 Jul"],["土潤溽暑","The earth is damp, the heat is heavy","28 Jul–1 Aug"],["大雨時行","Great rains come in their time","2–7 Aug"],["涼風至","Cool winds arrive","8–12 Aug"],["白露降","White dew descends","13–17 Aug"],["寒蟬鳴","Cold cicadas sing","18–22 Aug"],["鷹乃祭鳥","Hawks lay out their prey","23–27 Aug"],["天地始肅","Heaven and earth grow austere","28 Aug–2 Sep"],["禾乃登","The grain ripens","3–7 Sep"],["鴻雁來","Wild geese arrive","8–12 Sep"],["玄鳥歸","Swallows depart","13–17 Sep"],["群鳥養羞","Birds store food for winter","18–22 Sep"],["雷始收聲","Thunder withdraws its voice","23–27 Sep"],["蟄蟲坯戶","Hibernating insects seal their doors","28 Sep–2 Oct"],["水始涸","Waters begin to dry","3–7 Oct"],["鴻雁來賓","Wild geese arrive as guests","8–12 Oct"],["雀入大水為蛤","Sparrows enter the sea and become clams","13–17 Oct"],["菊有黃華","Chrysanthemums bloom yellow","18–22 Oct"],["豺乃祭獸","Dholes lay out their prey","23–27 Oct"],["草木黃落","Grass and trees yellow and fall","28 Oct–1 Nov"],["蟄蟲咸俯","Hibernating insects all bow down","2–6 Nov"],["水始冰","Water begins to freeze","7–11 Nov"],["地始凍","The earth begins to freeze","12–16 Nov"],["雉入大水為蜃","Pheasants enter the sea and become great clams","17–21 Nov"],["虹藏不見","Rainbows hide away","22–26 Nov"],["天氣上升地氣下降","Heaven's breath rises, earth's breath descends","27 Nov–1 Dec"],["閉塞而成冬","Everything closes, and winter is made","2–6 Dec"],["鶡鴠不鳴","The hedan bird falls silent","7–11 Dec"],["虎始交","Tigers begin to mate","12–16 Dec"],["荔挺出","Wild iris shoots up","17–21 Dec"],["蚯蚓結","Earthworms curl up","22–26 Dec"],["麋角解","Milu deer shed their antlers","27–31 Dec"],["水泉動","Springs begin to stir","1–5 Jan"],["雁北鄉","Wild geese turn north","6–10 Jan"],["鵲始巢","Magpies begin to nest","11–14 Jan"],["雉雊","Pheasants call","15–19 Jan"],["雞乳","Hens begin to brood","20–24 Jan"],["征鳥厲疾","Birds of prey fly fierce and swift","25–29 Jan"],["水澤腹堅","Ice is thick on lakes and marshes","30 Jan–3 Feb"],["東風解凍","The east wind melts the ice","4–8 Feb"],["蟄蟲始振","Hibernating insects begin to stir","9–13 Feb"],["魚陟負冰","Fish rise up beneath the ice","14–18 Feb"],["獺祭魚","Otters lay out their fish","19–23 Feb"],["候雁北","Wild geese fly north","24–28 Feb"],["草木萌動","Grass and trees begin to sprout","29 Feb–4 Mar"],["桃始華","Peach trees begin to blossom","5–9 Mar"],["倉庚鳴","Orioles sing","10–14 Mar"],["鷹化為鳩","Hawks turn into doves","15–19 Mar"],["玄鳥至","Swallows arrive","20–24 Mar"],["雷乃發聲","Thunder raises its voice","25–29 Mar"],["始電","Lightning begins","30 Mar–3 Apr"],["桐始華","Paulownia begins to flower","4–8 Apr"],["田鼠化為鴽","Field mice turn into quails","9–13 Apr"],["虹始見","Rainbows first appear","14–18 Apr"],["萍始生","Duckweed begins to grow","19–24 Apr"],["鳴鳩拂其羽","Turtledoves brush their feathers","25–29 Apr"],["戴勝降于桑","Hoopoes alight on the mulberry","30 Apr–4 May"],["螻蟈鳴","Mole crickets call","5–9 May"],["蚯蚓出","Earthworms come out","10–14 May"],["王瓜生","Snake gourd grows","15–19 May"],["苦菜秀","Sow thistle flowers","20–25 May"],["靡草死","Fine grasses die","26–30 May"],["麥秋至","The wheat harvest arrives","31 May–4 Jun"],["螳螂生","Mantises are born","5–9 Jun"],["鵙始鳴","Shrikes begin to call","10–14 Jun"],["反舌無聲","The blackbird falls silent","15–20 Jun"]];
+        var $ = function (i) { return document.getElementById(i); }, svg = $('score'), r = $('year'), timer;
+        function show(i) {
+            $('now').setAttribute('cx', P[i][0]); $('now').setAttribute('cy', P[i][1]);
+            $('n').textContent = i + 1; $('z').textContent = H[i][0]; $('e').textContent = H[i][1]; $('t').textContent = H[i][2];
+            r.value = i + 1; r.setAttribute('aria-valuetext', (i + 1) + ', ' + H[i][1]);
+        }
+        function stop() { clearInterval(timer); }
+        function near(ev) {
+            stop();
+            var b = svg.getBoundingClientRect(), x = 130 + (ev.clientX - b.left) / b.width * 3740, y = 90 + (ev.clientY - b.top) / b.height * 3560, k = 0, m = 1e12;
+            P.forEach(function (p, i) { var d = (p[0]-x)*(p[0]-x) + (p[1]-y)*(p[1]-y); if (d < m) { m = d; k = i; } });
+            show(k);
+        }
+        svg.addEventListener('click', near);
+        svg.addEventListener('pointermove', function (ev) { if (ev.pointerType === 'mouse') near(ev); });
+        r.addEventListener('input', function () { stop(); show(r.value - 1); });
+        r.addEventListener('focus', stop);
+        if (!matchMedia('(prefers-reduced-motion: reduce)').matches) timer = setInterval(function () { show(r.value % 72); }, 1800);
+    })();
+    </script>
+</body>
+</html>
