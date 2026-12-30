@@ -1,71 +1,43 @@
-function lockScroll() {
-    document.body.style.overflow = 'hidden';
-}
+// Every page exists once per language (index.html, index-es.html, ...).
+// The language a visitor picks is remembered for the next time they open the home page.
+(function () {
+    function get(s, k) { try { return window[s].getItem(k); } catch (e) { return null; } }
+    function set(s, k, v) { try { window[s].setItem(k, v); } catch (e) {} }
 
-function unlockScrollIfNoneOpen() {
-    const award = document.getElementById('award-popup');
-    const pool = document.getElementById('pool-popup');
-    const awardOpen = award && getComputedStyle(award).display !== 'none';
-    const poolOpen = pool && getComputedStyle(pool).display !== 'none';
-    if (!awardOpen && !poolOpen) {
-        document.body.style.overflow = '';
+    var popup = document.getElementById('pool-popup');
+    var active = document.querySelector('header .lang-option.active');
+    var here = active ? active.getAttribute('data-setlang') : 'en';
+    var saved = get('localStorage', 'doa-lang');
+    if (saved === 'jp') saved = 'ja';
+
+    var inside = document.referrer.indexOf(location.origin + '/') === 0;
+    if (popup && here === 'en' && saved && saved !== 'en' && !inside) {
+        var link = document.querySelector('header .lang-option[data-setlang="' + saved + '"]');
+        if (link) { location.replace(link.getAttribute('href')); return; }
     }
-}
 
-function closePopup() {
-    const popup = document.getElementById('award-popup');
-    if (!popup) return;
-    popup.style.opacity = '0';
-    setTimeout(() => { popup.style.display = 'none'; unlockScrollIfNoneOpen(); }, 500);
-}
-
-function openPopup() {
-    const popup = document.getElementById('award-popup');
-    if (!popup) return;
-    popup.style.display = 'block';
-    lockScroll();
-    setTimeout(() => { popup.style.opacity = '1'; }, 10);
-}
-
-function closePoolPopup() {
-    const popup = document.getElementById('pool-popup');
-    if (!popup) return;
-    popup.style.opacity = '0';
-    setTimeout(() => { popup.style.display = 'none'; unlockScrollIfNoneOpen(); }, 500);
-}
-
-function openPoolPopup() {
-    const popup = document.getElementById('pool-popup');
-    if (!popup) return;
-    popup.style.display = 'block';
-    lockScroll();
-    setTimeout(() => { popup.style.opacity = '1'; }, 10);
-}
-
-function setLang(lang, evt) {
-    document.querySelectorAll('.i18n').forEach(el => {
-        el.classList.toggle('hidden', el.getAttribute('data-lang') !== lang);
+    document.querySelectorAll('.lang-option').forEach(function (a) {
+        a.addEventListener('click', function () {
+            set('localStorage', 'doa-lang', a.getAttribute('data-setlang'));
+            // Changing language from the page itself does not reopen the popup.
+            if (popup && !a.closest('#pool-popup')) set('sessionStorage', 'doa-skip-popup', '1');
+        });
     });
-    document.querySelectorAll('.lang-switch span.lang-option').forEach(s => s.classList.remove('active'));
-    document.documentElement.setAttribute('lang', lang);
 
-    const target = (evt && evt.target) ? evt.target : (window.event ? window.event.target : null);
-    if (target) target.classList.add('active');
+    window.closePoolPopup = function () {
+        if (!popup) return;
+        popup.style.opacity = '0';
+        document.body.style.overflow = '';
+        setTimeout(function () { popup.style.display = 'none'; }, 500);
+    };
 
-    try { localStorage.setItem('doa-lang', lang); } catch (e) {}
-}
-
-document.addEventListener('DOMContentLoaded', function () {
-    let saved = 'en';
-    try { saved = localStorage.getItem('doa-lang') || 'en'; } catch (e) {}
-    const trigger = document.querySelector('.lang-switch span.lang-option[data-setlang="' + saved + '"]');
-    if (trigger) {
-        setLang(saved, { target: trigger });
+    // The popup opens every time a visitor enters the home page.
+    if (!popup) return;
+    if (get('sessionStorage', 'doa-skip-popup')) {
+        try { sessionStorage.removeItem('doa-skip-popup'); } catch (e) {}
+        return;
     }
-
-    // POOL popup opens every time the site is entered (index only).
-    // Concéntrico popup stays manual-only (opens only via its § trigger).
-    if (document.getElementById('pool-popup')) {
-        openPoolPopup();
-    }
-});
+    popup.style.display = 'block';
+    document.body.style.overflow = 'hidden';
+    setTimeout(function () { popup.style.opacity = '1'; }, 10);
+})();
