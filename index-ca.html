@@ -29,7 +29,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&amp;display=swap&amp;text=%E5%86%AC%E8%B6%8A" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&amp;display=swap&amp;text=%E4%B8%AD%E5%86%AC%E6%96%87%E6%97%A5%E6%9C%AC%E7%B9%81%E8%AA%9E%E8%B6%8A%E9%AB%94" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -39,18 +39,23 @@
             <button class="close-btn" onclick="closePoolPopup()">[ Tancar / Entrar ]</button>
             <p class="popup-intro">Dancing on Architecture és un col·lectiu de recerca artística de Marc Zaragoza, Roser Tutusaus i Tom Weksler que explora la relació entre el cos en moviment, l'arquitectura i el cinema.</p>
             <div class="popup-lang lang-switch">
-                <a href="./" class="lang-option" hreflang="en" lang="en" data-setlang="en">EN</a>
-                <a href="index-es.html" class="lang-option" hreflang="es" lang="es" data-setlang="es">ES</a>
-                <a href="index-ca.html" class="lang-option active" hreflang="ca" lang="ca" data-setlang="ca">CA</a>
-                <a href="index-fr.html" class="lang-option" hreflang="fr" lang="fr" data-setlang="fr">FR</a>
-                <a href="index-de.html" class="lang-option" hreflang="de" lang="de" data-setlang="de">DE</a>
-                <a href="index-zh.html" class="lang-option" hreflang="zh-Hant" lang="zh-Hant" data-setlang="zh">ZH</a>
-                <a href="index-ja.html" class="lang-option" hreflang="ja" lang="ja" data-setlang="ja">JP</a>
+                <details class="lang-menu">
+                    <summary aria-label="Idioma: Català">CA</summary>
+                    <div class="lang-list">
+                        <a href="./" class="lang-option" hreflang="en" lang="en" data-setlang="en">English</a>
+                        <a href="index-es.html" class="lang-option" hreflang="es" lang="es" data-setlang="es">Español</a>
+                        <a href="index-ca.html" class="lang-option active" hreflang="ca" lang="ca" data-setlang="ca">Català</a>
+                        <a href="index-fr.html" class="lang-option" hreflang="fr" lang="fr" data-setlang="fr">Français</a>
+                        <a href="index-de.html" class="lang-option" hreflang="de" lang="de" data-setlang="de">Deutsch</a>
+                        <a href="index-zh.html" class="lang-option" hreflang="zh-Hant" lang="zh-Hant" data-setlang="zh">繁體中文</a>
+                        <a href="index-ja.html" class="lang-option" hreflang="ja" lang="ja" data-setlang="ja">日本語</a>
+                    </div>
+                </details>
             </div>
 
             <a class="popup-main" href="wintering-ca.html"><img src="wintering-dongju-01.jpg" alt="La Mysterious Little Bay vista des dels penya-segats, Dongju, illes Matsu" width="2000" height="1333"></a>
             <div class="popup-text">
-                <h2>Wintering <span class="cjk" lang="zh-Hant">越冬</span></h2>
+                <h2>3 : Wintering <span class="cjk" lang="zh-Hant">越冬</span></h2>
                 <p class="strong">Seleccionat per a la 4a Biennal de Matsu</p>
                 <p>Un dels sis projectes escollits entre 528 propostes de 82 països.</p>
                 <p>Dongju, illes Matsu, del 20 d'agost al 7 de novembre de 2027.</p>
@@ -61,7 +66,7 @@
 
             <div class="popup-half">
                 <video autoplay muted loop playsinline poster="plano-latente-poster.jpg" aria-label="El Plano Latente: participants al Paseo del Espolón, Logronyo"><source src="popup-plano-latente.mp4" type="video/mp4"></video>
-                <h2>El Plano Latente</h2>
+                <h2>2 : El Plano Latente</h2>
                 <p class="strong">Premi Identitat i Ficció, Concéntrico 12</p>
                 <p>Al documental <em>Common Ground</em>, de Canal180 i Concéntrico.</p>
                 <a class="link-cta" href="2-plano-latente-ca.html"><span>Veure El Plano Latente</span></a>
@@ -78,7 +83,7 @@
                         <img src="athens-laurel.png" alt="17th Athens Video Dance Project, Selecció oficial" width="700" height="641">
                     </div>
                 </div>
-                <h2>Structure</h2>
+                <h2>1 : Structure</h2>
                 <p class="strong">Sis seleccions oficials el 2026</p>
                 <p>POOL Berlin, FIVRS, OFF Curiosa Granada, TJLAND FIVQ, Mignolo, Athens Video Dance Project.</p>
                 <a class="link-cta" href="1-estructura-ca.html"><span>Veure Structure</span></a>
@@ -91,17 +96,21 @@
             <h1 class="brand">Dancing on Architecture</h1>
             <nav class="lang-switch" aria-label="Navegació i idioma">
                 <a href="index-ca.html" class="nav-link active" title="Dancing on Architecture" aria-label="Dancing on Architecture">0:</a>
-                <a href="1-intima-ca.html" class="nav-link" title="1: Íntima" aria-label="1: Íntima">1:</a>
-                <a href="2-civica-ca.html" class="nav-link" title="2: Cívica" aria-label="2: Cívica">2:</a>
-                <a href="3-paisaje-ca.html" class="nav-link" title="3: Natural" aria-label="3: Natural">3:</a>
-                <span class="nav-divider">|</span>
-                <a href="./" class="lang-option" hreflang="en" lang="en" data-setlang="en">EN</a>
-                <a href="index-es.html" class="lang-option" hreflang="es" lang="es" data-setlang="es">ES</a>
-                <a href="index-ca.html" class="lang-option active" hreflang="ca" lang="ca" data-setlang="ca">CA</a>
-                <a href="index-fr.html" class="lang-option" hreflang="fr" lang="fr" data-setlang="fr">FR</a>
-                <a href="index-de.html" class="lang-option" hreflang="de" lang="de" data-setlang="de">DE</a>
-                <a href="index-zh.html" class="lang-option" hreflang="zh-Hant" lang="zh-Hant" data-setlang="zh">ZH</a>
-                <a href="index-ja.html" class="lang-option" hreflang="ja" lang="ja" data-setlang="ja">JP</a>
+                <a href="1-intima-ca.html" class="nav-link" title="1 : Íntima" aria-label="1 : Íntima">1:</a>
+                <a href="2-civica-ca.html" class="nav-link" title="2 : Cívica" aria-label="2 : Cívica">2:</a>
+                <a href="3-paisaje-ca.html" class="nav-link" title="3 : Natural" aria-label="3 : Natural">3:</a>
+                <details class="lang-menu">
+                    <summary aria-label="Idioma: Català">CA</summary>
+                    <div class="lang-list">
+                        <a href="./" class="lang-option" hreflang="en" lang="en" data-setlang="en">English</a>
+                        <a href="index-es.html" class="lang-option" hreflang="es" lang="es" data-setlang="es">Español</a>
+                        <a href="index-ca.html" class="lang-option active" hreflang="ca" lang="ca" data-setlang="ca">Català</a>
+                        <a href="index-fr.html" class="lang-option" hreflang="fr" lang="fr" data-setlang="fr">Français</a>
+                        <a href="index-de.html" class="lang-option" hreflang="de" lang="de" data-setlang="de">Deutsch</a>
+                        <a href="index-zh.html" class="lang-option" hreflang="zh-Hant" lang="zh-Hant" data-setlang="zh">繁體中文</a>
+                        <a href="index-ja.html" class="lang-option" hreflang="ja" lang="ja" data-setlang="ja">日本語</a>
+                    </div>
+                </details>
             </nav>
         </header>
 
@@ -116,20 +125,20 @@
         <h2 class="works-label plain">El projecte es desplega en tres escales. El que canvia de l'una a l'altra és la mesura.</h2>
         <section class="scales">
             <a href="1-intima-ca.html">
-                <img src="structure-1.jpg" alt="1: Íntima. Un intèrpret davant d&#x27;un mur de formigó" width="1440" height="1800" loading="lazy">
-                <h2>1: Íntima</h2>
+                <img src="structure-1.jpg" alt="1 : Íntima. Un intèrpret davant d&#x27;un mur de formigó" width="1440" height="1800" loading="lazy">
+                <h2>1 : Íntima</h2>
                 <p>Cos i arquitectura. La intimitat com a negociació d'espai.</p>
                 <p class="strong">El cos és la mesura.</p>
             </a>
             <a href="2-civica-ca.html">
-                <img src="plano-latente-6.jpg" alt="2: Cívica. Una filera de participants agafats de la mà" width="1000" height="1500" loading="lazy">
-                <h2>2: Cívica</h2>
+                <img src="plano-latente-6.jpg" alt="2 : Cívica. Una filera de participants agafats de la mà" width="1000" height="1500" loading="lazy">
+                <h2>2 : Cívica</h2>
                 <p>Cossos a l'espai públic. La multitud com a estructura col·lectiva.</p>
                 <p class="strong">La mesura és comuna.</p>
             </a>
             <a href="3-paisaje-ca.html">
-                <img src="wintering-dongju-03.jpg" alt="3: Natural. Una cala a Dongju, illes Matsu" width="1600" height="1067" loading="lazy">
-                <h2>3: Natural</h2>
+                <img src="wintering-dongju-03.jpg" alt="3 : Natural. Una cala a Dongju, illes Matsu" width="1600" height="1067" loading="lazy">
+                <h2>3 : Natural</h2>
                 <p>El cos absorbit pel paisatge. L'escala on allò humà deixa de ser la mesura.</p>
                 <p class="strong">El cos és testimoni.</p>
             </a>

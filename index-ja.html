@@ -30,7 +30,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&amp;display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&amp;display=swap&amp;text=%E5%86%AC%E8%B6%8A" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&amp;display=swap&amp;text=%E4%B8%AD%E5%86%AC%E6%96%87%E7%B9%81%E8%B6%8A%E9%AB%94" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -40,18 +40,23 @@
             <button class="close-btn" onclick="closePoolPopup()">[ 閉じる / サイトへ ]</button>
             <p class="popup-intro">Dancing on Architecture は、Marc Zaragoza、Roser Tutusaus、Tom Weksler による芸術研究コレクティブであり、動く身体、建築、映像の関係を探求している。</p>
             <div class="popup-lang lang-switch">
-                <a href="./" class="lang-option" hreflang="en" lang="en" data-setlang="en">EN</a>
-                <a href="index-es.html" class="lang-option" hreflang="es" lang="es" data-setlang="es">ES</a>
-                <a href="index-ca.html" class="lang-option" hreflang="ca" lang="ca" data-setlang="ca">CA</a>
-                <a href="index-fr.html" class="lang-option" hreflang="fr" lang="fr" data-setlang="fr">FR</a>
-                <a href="index-de.html" class="lang-option" hreflang="de" lang="de" data-setlang="de">DE</a>
-                <a href="index-zh.html" class="lang-option" hreflang="zh-Hant" lang="zh-Hant" data-setlang="zh">ZH</a>
-                <a href="index-ja.html" class="lang-option active" hreflang="ja" lang="ja" data-setlang="ja">JP</a>
+                <details class="lang-menu">
+                    <summary aria-label="言語: 日本語">JP</summary>
+                    <div class="lang-list">
+                        <a href="./" class="lang-option" hreflang="en" lang="en" data-setlang="en">English</a>
+                        <a href="index-es.html" class="lang-option" hreflang="es" lang="es" data-setlang="es">Español</a>
+                        <a href="index-ca.html" class="lang-option" hreflang="ca" lang="ca" data-setlang="ca">Català</a>
+                        <a href="index-fr.html" class="lang-option" hreflang="fr" lang="fr" data-setlang="fr">Français</a>
+                        <a href="index-de.html" class="lang-option" hreflang="de" lang="de" data-setlang="de">Deutsch</a>
+                        <a href="index-zh.html" class="lang-option" hreflang="zh-Hant" lang="zh-Hant" data-setlang="zh">繁體中文</a>
+                        <a href="index-ja.html" class="lang-option active" hreflang="ja" lang="ja" data-setlang="ja">日本語</a>
+                    </div>
+                </details>
             </div>
 
             <a class="popup-main" href="wintering-ja.html"><img src="wintering-dongju-01.jpg" alt="崖の上から見た神秘小海湾、馬祖列島・東莒" width="2000" height="1333"></a>
             <div class="popup-text">
-                <h2>Wintering <span class="cjk" lang="zh-Hant">越冬</span></h2>
+                <h2>3 : Wintering <span class="cjk" lang="zh-Hant">越冬</span></h2>
                 <p class="strong">第4回馬祖ビエンナーレ選出</p>
                 <p>82か国528件の応募から選ばれた6作品の一つ。</p>
                 <p>馬祖列島・東莒、2027年8月20日〜11月7日。</p>
@@ -62,7 +67,7 @@
 
             <div class="popup-half">
                 <video autoplay muted loop playsinline poster="plano-latente-poster.jpg" aria-label="El Plano Latente：ログローニョ、パセオ・デル・エスポロンの参加者"><source src="popup-plano-latente.mp4" type="video/mp4"></video>
-                <h2>El Plano Latente</h2>
+                <h2>2 : El Plano Latente</h2>
                 <p class="strong">Concéntrico 12「アイデンティティとフィクション」賞</p>
                 <p>Canal180 と Concéntrico のドキュメンタリー『Common Ground』に登場。</p>
                 <a class="link-cta" href="2-plano-latente-ja.html"><span>El Plano Latente を見る</span></a>
@@ -79,7 +84,7 @@
                         <img src="athens-laurel.png" alt="17th Athens Video Dance Project, 公式選出" width="700" height="641">
                     </div>
                 </div>
-                <h2>Structure</h2>
+                <h2>1 : Structure</h2>
                 <p class="strong">2026年、6つの映画祭で公式選出</p>
                 <p>POOL Berlin, FIVRS, OFF Curiosa Granada, TJLAND FIVQ, Mignolo, Athens Video Dance Project.</p>
                 <a class="link-cta" href="1-estructura-ja.html"><span>Structure を見る</span></a>
@@ -92,17 +97,21 @@
             <h1 class="brand">Dancing on Architecture</h1>
             <nav class="lang-switch" aria-label="ナビゲーションと言語">
                 <a href="index-ja.html" class="nav-link active" title="Dancing on Architecture" aria-label="Dancing on Architecture">0:</a>
-                <a href="1-intima-ja.html" class="nav-link" title="1: 親密なスケール" aria-label="1: 親密なスケール">1:</a>
-                <a href="2-civica-ja.html" class="nav-link" title="2: 市民のスケール" aria-label="2: 市民のスケール">2:</a>
-                <a href="3-paisaje-ja.html" class="nav-link" title="3: 自然のスケール" aria-label="3: 自然のスケール">3:</a>
-                <span class="nav-divider">|</span>
-                <a href="./" class="lang-option" hreflang="en" lang="en" data-setlang="en">EN</a>
-                <a href="index-es.html" class="lang-option" hreflang="es" lang="es" data-setlang="es">ES</a>
-                <a href="index-ca.html" class="lang-option" hreflang="ca" lang="ca" data-setlang="ca">CA</a>
-                <a href="index-fr.html" class="lang-option" hreflang="fr" lang="fr" data-setlang="fr">FR</a>
-                <a href="index-de.html" class="lang-option" hreflang="de" lang="de" data-setlang="de">DE</a>
-                <a href="index-zh.html" class="lang-option" hreflang="zh-Hant" lang="zh-Hant" data-setlang="zh">ZH</a>
-                <a href="index-ja.html" class="lang-option active" hreflang="ja" lang="ja" data-setlang="ja">JP</a>
+                <a href="1-intima-ja.html" class="nav-link" title="1 : 親密なスケール" aria-label="1 : 親密なスケール">1:</a>
+                <a href="2-civica-ja.html" class="nav-link" title="2 : 市民のスケール" aria-label="2 : 市民のスケール">2:</a>
+                <a href="3-paisaje-ja.html" class="nav-link" title="3 : 自然のスケール" aria-label="3 : 自然のスケール">3:</a>
+                <details class="lang-menu">
+                    <summary aria-label="言語: 日本語">JP</summary>
+                    <div class="lang-list">
+                        <a href="./" class="lang-option" hreflang="en" lang="en" data-setlang="en">English</a>
+                        <a href="index-es.html" class="lang-option" hreflang="es" lang="es" data-setlang="es">Español</a>
+                        <a href="index-ca.html" class="lang-option" hreflang="ca" lang="ca" data-setlang="ca">Català</a>
+                        <a href="index-fr.html" class="lang-option" hreflang="fr" lang="fr" data-setlang="fr">Français</a>
+                        <a href="index-de.html" class="lang-option" hreflang="de" lang="de" data-setlang="de">Deutsch</a>
+                        <a href="index-zh.html" class="lang-option" hreflang="zh-Hant" lang="zh-Hant" data-setlang="zh">繁體中文</a>
+                        <a href="index-ja.html" class="lang-option active" hreflang="ja" lang="ja" data-setlang="ja">日本語</a>
+                    </div>
+                </details>
             </nav>
         </header>
 
@@ -117,20 +126,20 @@
         <h2 class="works-label plain">プロジェクトは三つのスケールで展開される。スケールごとに変わるのは、尺度である。</h2>
         <section class="scales">
             <a href="1-intima-ja.html">
-                <img src="structure-1.jpg" alt="1: 親密なスケール。コンクリート壁の前のパフォーマー" width="1440" height="1800" loading="lazy">
-                <h2>1: 親密なスケール</h2>
+                <img src="structure-1.jpg" alt="1 : 親密なスケール。コンクリート壁の前のパフォーマー" width="1440" height="1800" loading="lazy">
+                <h2>1 : 親密なスケール</h2>
                 <p>身体と建築。親密さとは、空間との交渉である。</p>
                 <p class="strong">身体が尺度である。</p>
             </a>
             <a href="2-civica-ja.html">
-                <img src="plano-latente-6.jpg" alt="2: 市民のスケール。手をつないで並ぶ参加者" width="1000" height="1500" loading="lazy">
-                <h2>2: 市民のスケール</h2>
+                <img src="plano-latente-6.jpg" alt="2 : 市民のスケール。手をつないで並ぶ参加者" width="1000" height="1500" loading="lazy">
+                <h2>2 : 市民のスケール</h2>
                 <p>公共空間における身体。群衆とは、集団的な構造である。</p>
                 <p class="strong">尺度は共有される。</p>
             </a>
             <a href="3-paisaje-ja.html">
-                <img src="wintering-dongju-03.jpg" alt="3: 自然のスケール。馬祖列島・東莒の入り江" width="1600" height="1067" loading="lazy">
-                <h2>3: 自然のスケール</h2>
+                <img src="wintering-dongju-03.jpg" alt="3 : 自然のスケール。馬祖列島・東莒の入り江" width="1600" height="1067" loading="lazy">
+                <h2>3 : 自然のスケール</h2>
                 <p>風景に吸収される身体。人間が尺度であることをやめるスケール。</p>
                 <p class="strong">身体は証人である。</p>
             </a>

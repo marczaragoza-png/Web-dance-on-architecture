@@ -29,7 +29,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&amp;display=swap&amp;text=%E5%86%AC%E8%B6%8A" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&amp;display=swap&amp;text=%E4%B8%AD%E5%86%AC%E6%96%87%E6%97%A5%E6%9C%AC%E7%B9%81%E8%AA%9E%E8%B6%8A%E9%AB%94" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -39,18 +39,23 @@
             <button class="close-btn" onclick="closePoolPopup()">[ Cerrar / Entrar ]</button>
             <p class="popup-intro">Dancing on Architecture es un colectivo de investigación artística de Marc Zaragoza, Roser Tutusaus y Tom Weksler que explora la relación entre el cuerpo en movimiento, la arquitectura y el cine.</p>
             <div class="popup-lang lang-switch">
-                <a href="./" class="lang-option" hreflang="en" lang="en" data-setlang="en">EN</a>
-                <a href="index-es.html" class="lang-option active" hreflang="es" lang="es" data-setlang="es">ES</a>
-                <a href="index-ca.html" class="lang-option" hreflang="ca" lang="ca" data-setlang="ca">CA</a>
-                <a href="index-fr.html" class="lang-option" hreflang="fr" lang="fr" data-setlang="fr">FR</a>
-                <a href="index-de.html" class="lang-option" hreflang="de" lang="de" data-setlang="de">DE</a>
-                <a href="index-zh.html" class="lang-option" hreflang="zh-Hant" lang="zh-Hant" data-setlang="zh">ZH</a>
-                <a href="index-ja.html" class="lang-option" hreflang="ja" lang="ja" data-setlang="ja">JP</a>
+                <details class="lang-menu">
+                    <summary aria-label="Idioma: Español">ES</summary>
+                    <div class="lang-list">
+                        <a href="./" class="lang-option" hreflang="en" lang="en" data-setlang="en">English</a>
+                        <a href="index-es.html" class="lang-option active" hreflang="es" lang="es" data-setlang="es">Español</a>
+                        <a href="index-ca.html" class="lang-option" hreflang="ca" lang="ca" data-setlang="ca">Català</a>
+                        <a href="index-fr.html" class="lang-option" hreflang="fr" lang="fr" data-setlang="fr">Français</a>
+                        <a href="index-de.html" class="lang-option" hreflang="de" lang="de" data-setlang="de">Deutsch</a>
+                        <a href="index-zh.html" class="lang-option" hreflang="zh-Hant" lang="zh-Hant" data-setlang="zh">繁體中文</a>
+                        <a href="index-ja.html" class="lang-option" hreflang="ja" lang="ja" data-setlang="ja">日本語</a>
+                    </div>
+                </details>
             </div>
 
             <a class="popup-main" href="wintering-es.html"><img src="wintering-dongju-01.jpg" alt="La Mysterious Little Bay vista desde los acantilados, Dongju, islas Matsu" width="2000" height="1333"></a>
             <div class="popup-text">
-                <h2>Wintering <span class="cjk" lang="zh-Hant">越冬</span></h2>
+                <h2>3 : Wintering <span class="cjk" lang="zh-Hant">越冬</span></h2>
                 <p class="strong">Seleccionado para la 4ª Bienal de Matsu</p>
                 <p>Uno de los seis proyectos elegidos entre 528 propuestas de 82 países.</p>
                 <p>Dongju, islas Matsu, del 20 de agosto al 7 de noviembre de 2027.</p>
@@ -61,7 +66,7 @@
 
             <div class="popup-half">
                 <video autoplay muted loop playsinline poster="plano-latente-poster.jpg" aria-label="El Plano Latente: participantes en el Paseo del Espolón, Logroño"><source src="popup-plano-latente.mp4" type="video/mp4"></video>
-                <h2>El Plano Latente</h2>
+                <h2>2 : El Plano Latente</h2>
                 <p class="strong">Premio Identidad y Ficción, Concéntrico 12</p>
                 <p>En <em>Common Ground</em>, el documental de Canal180 y Concéntrico.</p>
                 <a class="link-cta" href="2-plano-latente-es.html"><span>Ver El Plano Latente</span></a>
@@ -78,7 +83,7 @@
                         <img src="athens-laurel.png" alt="17th Athens Video Dance Project, Selección oficial" width="700" height="641">
                     </div>
                 </div>
-                <h2>Structure</h2>
+                <h2>1 : Structure</h2>
                 <p class="strong">Seis selecciones oficiales en 2026</p>
                 <p>POOL Berlin, FIVRS, OFF Curiosa Granada, TJLAND FIVQ, Mignolo, Athens Video Dance Project.</p>
                 <a class="link-cta" href="1-estructura-es.html"><span>Ver Structure</span></a>
@@ -91,17 +96,21 @@
             <h1 class="brand">Dancing on Architecture</h1>
             <nav class="lang-switch" aria-label="Navegación e idioma">
                 <a href="index-es.html" class="nav-link active" title="Dancing on Architecture" aria-label="Dancing on Architecture">0:</a>
-                <a href="1-intima-es.html" class="nav-link" title="1: Íntima" aria-label="1: Íntima">1:</a>
-                <a href="2-civica-es.html" class="nav-link" title="2: Cívica" aria-label="2: Cívica">2:</a>
-                <a href="3-paisaje-es.html" class="nav-link" title="3: Natural" aria-label="3: Natural">3:</a>
-                <span class="nav-divider">|</span>
-                <a href="./" class="lang-option" hreflang="en" lang="en" data-setlang="en">EN</a>
-                <a href="index-es.html" class="lang-option active" hreflang="es" lang="es" data-setlang="es">ES</a>
-                <a href="index-ca.html" class="lang-option" hreflang="ca" lang="ca" data-setlang="ca">CA</a>
-                <a href="index-fr.html" class="lang-option" hreflang="fr" lang="fr" data-setlang="fr">FR</a>
-                <a href="index-de.html" class="lang-option" hreflang="de" lang="de" data-setlang="de">DE</a>
-                <a href="index-zh.html" class="lang-option" hreflang="zh-Hant" lang="zh-Hant" data-setlang="zh">ZH</a>
-                <a href="index-ja.html" class="lang-option" hreflang="ja" lang="ja" data-setlang="ja">JP</a>
+                <a href="1-intima-es.html" class="nav-link" title="1 : Íntima" aria-label="1 : Íntima">1:</a>
+                <a href="2-civica-es.html" class="nav-link" title="2 : Cívica" aria-label="2 : Cívica">2:</a>
+                <a href="3-paisaje-es.html" class="nav-link" title="3 : Natural" aria-label="3 : Natural">3:</a>
+                <details class="lang-menu">
+                    <summary aria-label="Idioma: Español">ES</summary>
+                    <div class="lang-list">
+                        <a href="./" class="lang-option" hreflang="en" lang="en" data-setlang="en">English</a>
+                        <a href="index-es.html" class="lang-option active" hreflang="es" lang="es" data-setlang="es">Español</a>
+                        <a href="index-ca.html" class="lang-option" hreflang="ca" lang="ca" data-setlang="ca">Català</a>
+                        <a href="index-fr.html" class="lang-option" hreflang="fr" lang="fr" data-setlang="fr">Français</a>
+                        <a href="index-de.html" class="lang-option" hreflang="de" lang="de" data-setlang="de">Deutsch</a>
+                        <a href="index-zh.html" class="lang-option" hreflang="zh-Hant" lang="zh-Hant" data-setlang="zh">繁體中文</a>
+                        <a href="index-ja.html" class="lang-option" hreflang="ja" lang="ja" data-setlang="ja">日本語</a>
+                    </div>
+                </details>
             </nav>
         </header>
 
@@ -116,20 +125,20 @@
         <h2 class="works-label plain">El proyecto se despliega en tres escalas. Lo que cambia de una a otra es la medida.</h2>
         <section class="scales">
             <a href="1-intima-es.html">
-                <img src="structure-1.jpg" alt="1: Íntima. Un intérprete ante un muro de hormigón" width="1440" height="1800" loading="lazy">
-                <h2>1: Íntima</h2>
+                <img src="structure-1.jpg" alt="1 : Íntima. Un intérprete ante un muro de hormigón" width="1440" height="1800" loading="lazy">
+                <h2>1 : Íntima</h2>
                 <p>Cuerpo y arquitectura. La intimidad como negociación de espacio.</p>
                 <p class="strong">El cuerpo es la medida.</p>
             </a>
             <a href="2-civica-es.html">
-                <img src="plano-latente-6.jpg" alt="2: Cívica. Una fila de participantes cogidos de la mano" width="1000" height="1500" loading="lazy">
-                <h2>2: Cívica</h2>
+                <img src="plano-latente-6.jpg" alt="2 : Cívica. Una fila de participantes cogidos de la mano" width="1000" height="1500" loading="lazy">
+                <h2>2 : Cívica</h2>
                 <p>Cuerpos en el espacio público. La multitud como estructura colectiva.</p>
                 <p class="strong">La medida es común.</p>
             </a>
             <a href="3-paisaje-es.html">
-                <img src="wintering-dongju-03.jpg" alt="3: Natural. Una cala en Dongju, islas Matsu" width="1600" height="1067" loading="lazy">
-                <h2>3: Natural</h2>
+                <img src="wintering-dongju-03.jpg" alt="3 : Natural. Una cala en Dongju, islas Matsu" width="1600" height="1067" loading="lazy">
+                <h2>3 : Natural</h2>
                 <p>El cuerpo absorbido por el paisaje. La escala donde lo humano deja de ser la medida.</p>
                 <p class="strong">El cuerpo es testigo.</p>
             </a>
