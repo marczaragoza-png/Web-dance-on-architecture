@@ -24,6 +24,15 @@
         });
     });
 
+    // Language menu: closes with a click outside or with Escape.
+    var menus = document.querySelectorAll('.lang-menu');
+    document.addEventListener('click', function (ev) {
+        menus.forEach(function (m) { if (!m.contains(ev.target)) m.open = false; });
+    });
+    document.addEventListener('keydown', function (ev) {
+        if (ev.key === 'Escape') menus.forEach(function (m) { if (m.open) { m.open = false; m.querySelector('summary').focus(); } });
+    });
+
     window.closePoolPopup = function () {
         if (!popup) return;
         popup.style.opacity = '0';
