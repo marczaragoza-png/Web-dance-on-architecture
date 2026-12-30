@@ -25,46 +25,11 @@
     <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/png" href="favicon.png">
     <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": ["Organization", "PerformingGroup"], "@id": "https://dancing-on-architecture.org/#collective", "name": "Dancing on Architecture", "url": "https://dancing-on-architecture.org/", "member": [{"@type": "Person", "name": "Marc Zaragoza", "url": "https://www.m-i-r-a.com/"}, {"@type": "Person", "name": "Roser Tutusaus", "url": "https://www.poeticabeligerante.org/"}, {"@type": "Person", "name": "Tom Weksler", "url": "https://www.wondergroundcompany.com/"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dancing on Architecture", "item": "https://dancing-on-architecture.org/index-zh.html"}, {"@type": "ListItem", "position": 2, "name": "3: 自然尺度", "item": "https://dancing-on-architecture.org/3-paisaje-zh.html"}, {"@type": "ListItem", "position": 3, "name": "Wintering", "item": "https://dancing-on-architecture.org/wintering-zh.html"}]}, {"@type": "ExhibitionEvent", "name": "4th Matsu Biennial", "startDate": "2027-08-20", "endDate": "2027-11-07", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "location": {"@type": "Place", "name": "Dongju, Matsu Islands", "address": "Dongju, Matsu Islands"}, "image": "https://dancing-on-architecture.org/wintering-dongju-01.jpg", "description": "《越冬》Wintering，入選2027年第四屆馬祖國際藝術島的舞蹈影像：以七十二個站點，在馬祖東莒舞過一年。", "organizer": {"@type": "Organization", "name": "Matsu Biennial", "url": "https://matsubiennial.tw/en/"}, "performer": {"@id": "https://dancing-on-architecture.org/#collective"}, "url": "https://dancing-on-architecture.org/wintering-zh.html", "workFeatured": {"@id": "https://dancing-on-architecture.org/wintering.html#work"}}, {"@type": "CreativeWork", "@id": "https://dancing-on-architecture.org/wintering.html#work", "name": "Wintering", "alternateName": "越冬", "genre": "Videodance", "dateCreated": "2027", "contributor": [{"@type": "Person", "name": "Roser Tutusaus"}, {"@type": "Person", "name": "Tom Weksler"}], "subjectOf": {"@type": "WebPage", "url": "https://matsubiennial.tw/en/news/details/102"}, "url": "https://dancing-on-architecture.org/wintering-zh.html", "image": "https://dancing-on-architecture.org/wintering-dongju-01.jpg", "description": "《越冬》Wintering，入選2027年第四屆馬祖國際藝術島的舞蹈影像：以七十二個站點，在馬祖東莒舞過一年。", "creator": {"@id": "https://dancing-on-architecture.org/#collective"}, "author": [{"@type": "Person", "name": "Marc Zaragoza"}]}, {"@type": "WebPage", "@id": "https://dancing-on-architecture.org/wintering-zh.html#page", "url": "https://dancing-on-architecture.org/wintering-zh.html", "name": "越冬 Wintering，第四屆馬祖國際藝術島 | Dancing on Architecture", "description": "《越冬》Wintering，入選2027年第四屆馬祖國際藝術島的舞蹈影像：以七十二個站點，在馬祖東莒舞過一年。", "inLanguage": "zh-Hant", "isPartOf": {"@id": "https://dancing-on-architecture.org/#website"}, "primaryImageOfPage": "https://dancing-on-architecture.org/wintering-dongju-01.jpg", "mainEntity": {"@id": "https://dancing-on-architecture.org/wintering.html#work"}}]}</script>
+    <link rel="preload" href="libre-franklin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;600&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <style>
-        .w-head { grid-column: 1 / span 12; margin-bottom: 32px; }
-        .w-title { font-size: clamp(48px, 11vw, 150px); font-weight: 900; line-height: .95; letter-spacing: -.04em; }
-        .w-title span { font-weight: 400; letter-spacing: 0; font-size: .72em; white-space: nowrap; }
-        .w-sel { font-size: 13px; font-weight: 600; margin-top: 16px; }
-        .w-six { font-size: 13px; margin-bottom: 16px; }
-        .w-ann { font-size: 11px; margin-bottom: 0; }
-        .w-map { grid-column: 1 / span 8; margin-bottom: 100px; }
-        .w-map svg { width: 100%; height: auto; display: block; cursor: crosshair; }
-        .w-map .w { fill: none; stroke: #000; stroke-width: 13; }
-        .w-map .d { stroke-dasharray: 48 30; }
-        .w-map .st circle { fill: #fff; stroke: #000; stroke-width: 11; }
-        .w-map text { font: 600 86px Inter, 'Noto Sans TC', sans-serif; }
-        #now { fill: var(--accent); stroke: #000; stroke-width: 14; }
-        .w-read { grid-column: 9 / span 4; align-self: center; margin-bottom: 100px; }
-        .w-num { font-size: 64px; font-weight: 900; line-height: 1; letter-spacing: -.04em; font-variant-numeric: tabular-nums; }
-        .w-zh { font-size: 28px; margin-top: 12px; font-family: 'Noto Sans TC', sans-serif; }
-        .w-en { font-size: 18px; line-height: 1.3; margin-top: 4px; min-height: 2.6em; }
-        .w-date, .w-hint, .w-cap { font-size: 12px; color: #595959; margin-top: 8px; }
-        .w-read input { width: 100%; height: 44px; accent-color: #000; margin-top: 16px; display: block; }
-        .w-photos { grid-column: 1 / span 12; display: grid; grid-template-columns: 1fr 1fr; gap: var(--grid-gap); margin-bottom: 80px; }
-        .w-photos img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block; filter: grayscale(100%); transition: filter .8s ease; }
-        .w-photos img:hover { filter: none; }
-        .meta-row .meta-item { font-size: 11px; }
-        footer { grid-template-columns: repeat(3, 1fr); }
-        @media (max-width: 900px) {
-            body { padding: 32px 20px; }
-            .manifesto-text, .description-content { margin-bottom: 56px; }
-            .hero-image { margin-bottom: 48px; }
-            .w-map { margin-bottom: 24px; } .w-read { margin-bottom: 64px; }
-            .w-map text { font-size: 125px; }
-            .w-photos { grid-template-columns: 1fr; }
-            footer { grid-template-columns: 1fr 1fr; }
-        }
-    </style>
 </head>
 <body>
     <div class="grid">
@@ -87,7 +52,7 @@
         </header>
 
         <div class="w-head">
-            <h1 class="w-title">Wintering <span lang="zh-Hant">越冬</span></h1>
+            <h1 class="w-title">3: Wintering <span lang="zh-Hant">越冬</span></h1>
             <p class="w-sel">入選第四屆馬祖國際藝術島</p>
             <p class="w-six">從82國、528件提案中選出的六件作品之一。</p>
             <a href="https://matsubiennial.tw/en/news/details/102" target="_blank" rel="noopener" class="link-cta w-ann"><span>官方公告</span></a>
