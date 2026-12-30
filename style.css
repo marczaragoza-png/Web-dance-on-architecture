@@ -3,12 +3,14 @@
    Everything you may want to adjust is in these first lines.
    ========================================================================== */
 :root {
-    --font: 'Libre Franklin', 'Noto Sans TC', 'Noto Sans JP', sans-serif;
+    --font: 'Inter', 'Noto Sans TC', 'Noto Sans JP', sans-serif;
 
-    /* three sizes, no more */
-    --lead: 26px;   --lead-line: 34px;    /* the opening phrase            */
-    --text: 17px;   --text-line: 26px;    /* text, titles and links        */
-    --note: 13px;   --note-line: 20px;    /* menu, captions, credits       */
+    /* hierarchy, from top to bottom */
+    --h1: 48px;     --h1-line: 52px;      /* 1  page title: 1: Intimate, 1: Structure      */
+    --h2: 28px;     --h2-line: 34px;      /* 2  works and scales inside a page             */
+    --lead: 24px;   --lead-line: 32px;    /* 3  the opening phrase                         */
+    --text: 17px;   --text-line: 26px;    /* 4  text, links and small headings             */
+    --note: 13px;   --note-line: 20px;    /* 5  menu, captions, credits                    */
     --title-weight: 600;
 
     --line: 26px;                         /* one line of space             */
@@ -21,11 +23,11 @@
     --gray: #6b6b6b;
     --accent: #f2ff00;
 }
-html[lang="ja"] { --font: 'Libre Franklin', 'Noto Sans JP', 'Noto Sans TC', sans-serif; }
+html[lang="ja"] { --font: 'Inter', 'Noto Sans JP', 'Noto Sans TC', sans-serif; }
 
-/* Libre Franklin, SIL Open Font License, served from this site */
-@font-face { font-family: 'Libre Franklin'; src: url('libre-franklin.woff2') format('woff2'); font-weight: 100 900; font-style: normal; font-display: swap; }
-@font-face { font-family: 'Libre Franklin'; src: url('libre-franklin-italic.woff2') format('woff2'); font-weight: 100 900; font-style: italic; font-display: swap; }
+/* Inter, SIL Open Font License, served from this site */
+@font-face { font-family: 'Inter'; src: url('inter.woff2') format('woff2'); font-weight: 100 900; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Inter'; src: url('inter-italic.woff2') format('woff2'); font-weight: 100 900; font-style: italic; font-display: swap; }
 
 /* --- Base --- */
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -36,6 +38,8 @@ video { height: auto; }
 a { color: inherit; }
 h1, h2, h3 { font-size: inherit; line-height: inherit; font-weight: var(--title-weight); }
 strong { font-weight: var(--title-weight); }
+.scale-name, .work-title, .w-title { font-size: var(--h1); line-height: var(--h1-line); letter-spacing: -.025em; }
+.work h2, .scales h2, .popup-text h2, .popup-half h2 { font-size: var(--h2); line-height: var(--h2-line); letter-spacing: -.015em; margin-bottom: 6px; }
 .cjk, .w-title span { white-space: nowrap; }
 .caption, .w-cap, .w-hint, .w-date { font-size: var(--note); line-height: var(--note-line); color: var(--gray); }
 
@@ -58,7 +62,8 @@ header { display: flex; flex-wrap: wrap; justify-content: space-between; align-i
 .nav-divider { color: #ccc; }
 
 /* --- Title, opening image, phrase, text --- */
-.scale-name { margin-bottom: var(--line); }
+.scale-name { margin-bottom: 20px; }
+.work-title, .w-title { margin-bottom: 8px; }
 .work-sub { margin-bottom: var(--line); }
 .work-sub a { text-decoration: none; }
 .work-sub a:hover { text-decoration: underline; text-underline-offset: 4px; }
@@ -73,7 +78,8 @@ header { display: flex; flex-wrap: wrap; justify-content: space-between; align-i
 .description-content .link-cta { margin-right: 20px; }
 
 /* --- Home: the three scales --- */
-.works-label { font-weight: 400; margin-bottom: 12px; }
+.works-label { font-weight: var(--title-weight); margin-bottom: 12px; }
+.works-label.plain { font-weight: 400; }
 .scales { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gap); margin-bottom: var(--section); }
 .scales a { text-decoration: none; }
 .scales img { aspect-ratio: 3 / 2; object-fit: cover; object-position: 50% 60%; margin-bottom: 12px; }
@@ -81,6 +87,8 @@ header { display: flex; flex-wrap: wrap; justify-content: space-between; align-i
 
 /* --- Scale pages: works --- */
 .work { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap); align-items: start; border-top: 1px solid var(--black); padding-top: var(--line); margin-bottom: calc(var(--line) * 3); }
+/* titles line up with the top of the image */
+.work h2, .popup-text h2 { margin-top: -6px; }
 .work > a > img { aspect-ratio: 3 / 2; object-fit: cover; }
 .work > a > img.low { object-position: 50% 80%; }
 .work.small > img { width: calc(50% - var(--gap) / 2); aspect-ratio: 3 / 2; object-fit: cover; }
@@ -148,7 +156,7 @@ header { display: flex; flex-wrap: wrap; justify-content: space-between; align-i
 
 /* --- Phone and tablet --- */
 @media (max-width: 900px) {
-    :root { --lead: 22px; --lead-line: 30px; --section: 72px; --margin: 20px; --gap: 16px; }
+    :root { --h1: 36px; --h1-line: 40px; --h2: 24px; --h2-line: 30px; --lead: 21px; --lead-line: 29px; --section: 72px; --margin: 20px; --gap: 16px; }
     body { padding-top: 28px; }
     .grid, .popup-inner { display: block; }
     header { display: block; }
@@ -158,7 +166,8 @@ header { display: flex; flex-wrap: wrap; justify-content: space-between; align-i
     .scales, .work, .selections, .recognition { grid-template-columns: 1fr; }
     .scales, .recognition { gap: 36px; }
     .selections { gap: 13px; }
-    .work { gap: 12px; margin-bottom: 52px; }
+    .work { gap: 16px; margin-bottom: 52px; }
+    .work h2, .popup-text h2 { margin-top: 0; }
     .work.small > img { width: 100%; }
     .route text, .w-map text { font-size: 130px; }
     .engravings { display: grid; grid-template-columns: repeat(4, 1fr); }
